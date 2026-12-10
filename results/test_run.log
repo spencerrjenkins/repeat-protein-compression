@@ -1,0 +1,47 @@
+giant kw_repeat_giant done
+rpz: error: cannot parse '/var/folders/2t/w322jwqd4fsd0_s3v0hwdckh0000gp/T/rpzbenchbcosqr_n/a.out'
+ERROR 1V4F: Command '['build/rpz', 'compare', 'data/structures/1V4F.cif', '/var/folders/2t/w322jwqd4fsd0_s3v0hwdckh0000gp/T/rpzbenchbcosqr_n/a.out']' returned non-zero exit status 1.
+rpz: error: cannot parse '/var/folders/2t/w322jwqd4fsd0_s3v0hwdckh0000gp/T/rpzbenchc9r3_9pn/a.out'
+ERROR 2PNE: Command '['build/rpz', 'compare', 'data/structures/2PNE.cif', '/var/folders/2t/w322jwqd4fsd0_s3v0hwdckh0000gp/T/rpzbenchc9r3_9pn/a.out']' returned non-zero exit status 1.
+25/363
+rpz: error: cannot parse '/var/folders/2t/w322jwqd4fsd0_s3v0hwdckh0000gp/T/rpzbencho6ce4wqf/a.out'
+ERROR 1BD8: Command '['build/rpz', 'compare', 'data/structures/1BD8.cif', '/var/folders/2t/w322jwqd4fsd0_s3v0hwdckh0000gp/T/rpzbencho6ce4wqf/a.out']' returned non-zero exit status 1.
+rpz: error: cannot parse '/var/folders/2t/w322jwqd4fsd0_s3v0hwdckh0000gp/T/rpzbenchxwyyuhjg/a.out'
+ERROR 2RN2: Command '['build/rpz', 'compare', 'data/structures/2RN2.cif', '/var/folders/2t/w322jwqd4fsd0_s3v0hwdckh0000gp/T/rpzbenchxwyyuhjg/a.out']' returned non-zero exit status 1.
+50/363
+rpz: error: cannot parse '/var/folders/2t/w322jwqd4fsd0_s3v0hwdckh0000gp/T/rpzbenchxd4mlpbs/a.out'
+ERROR 3BOI: Command '['build/rpz', 'compare', 'data/structures/3BOI.cif', '/var/folders/2t/w322jwqd4fsd0_s3v0hwdckh0000gp/T/rpzbenchxd4mlpbs/a.out']' returned non-zero exit status 1.
+rpz: error: cannot parse '/var/folders/2t/w322jwqd4fsd0_s3v0hwdckh0000gp/T/rpzbench20fitc4x/a.out'
+ERROR 2RJM: Command '['build/rpz', 'compare', 'data/structures/2RJM.cif', '/var/folders/2t/w322jwqd4fsd0_s3v0hwdckh0000gp/T/rpzbench20fitc4x/a.out']' returned non-zero exit status 1.
+75/363
+100/363
+rpz: error: cannot parse '/var/folders/2t/w322jwqd4fsd0_s3v0hwdckh0000gp/T/rpzbenche3iarlwp/a.out'
+ERROR 6BL7: Command '['build/rpz', 'compare', 'data/structures/6BL7.cif', '/var/folders/2t/w322jwqd4fsd0_s3v0hwdckh0000gp/T/rpzbenche3iarlwp/a.out']' returned non-zero exit status 1.
+125/363
+rpz: error: cannot parse '/var/folders/2t/w322jwqd4fsd0_s3v0hwdckh0000gp/T/rpzbenchsfocrkto/a.out'
+ERROR 1CWP: Command '['build/rpz', 'compare', 'data/structures/1CWP.cif', '/var/folders/2t/w322jwqd4fsd0_s3v0hwdckh0000gp/T/rpzbenchsfocrkto/a.out']' returned non-zero exit status 1.
+150/363
+rpz: error: cannot parse '/var/folders/2t/w322jwqd4fsd0_s3v0hwdckh0000gp/T/rpzbenchfl9qzyv_/a.out'
+ERROR 3HR2: Command '['build/rpz', 'compare', 'data/structures/3HR2.cif', '/var/folders/2t/w322jwqd4fsd0_s3v0hwdckh0000gp/T/rpzbenchfl9qzyv_/a.out']' returned non-zero exit status 1.
+175/363
+200/363
+225/363
+rpz: error: cannot parse '/var/folders/2t/w322jwqd4fsd0_s3v0hwdckh0000gp/T/rpzbenchcemgo9u4/a.out'
+ERROR 7SGX: Command '['build/rpz', 'compare', 'data/structures/7SGX.cif', '/var/folders/2t/w322jwqd4fsd0_s3v0hwdckh0000gp/T/rpzbenchcemgo9u4/a.out']' returned non-zero exit status 1.
+250/363
+rpz: error: cannot parse '/var/folders/2t/w322jwqd4fsd0_s3v0hwdckh0000gp/T/rpzbench112kp7lk/a.out'
+ERROR 3PGA: Command '['build/rpz', 'compare', 'data/structures/3PGA.cif', '/var/folders/2t/w322jwqd4fsd0_s3v0hwdckh0000gp/T/rpzbench112kp7lk/a.out']' returned non-zero exit status 1.
+275/363
+rpz: error: cannot parse '/var/folders/2t/w322jwqd4fsd0_s3v0hwdckh0000gp/T/rpzbenchuuzxkoqt/a.out'
+ERROR 5KMR: Command '['build/rpz', 'compare', 'data/structures/5KMR.cif', '/var/folders/2t/w322jwqd4fsd0_s3v0hwdckh0000gp/T/rpzbenchuuzxkoqt/a.out']' returned non-zero exit status 1.
+300/363
+325/363
+350/363
+giant 3J3Y done
+giant 3J3Q done
+giant 7Y7A done
+giant 9MJN done
+giant 8CKB done
+giant 8GLV done
+giant 9FQR done
+giant 36ZA done

@@ -1,0 +1,49 @@
+id	kind	stratum	family	split	method	file_bytes	output_bytes	verified	format	coder_used	n_atoms	n_residues	n_polymer_chains	text_bytes	dict_bytes	exception_bytes	meta_bytes	bfactor_bytes	segment_bytes	coord_bytes	seq_residues	seq_sequences	seq_header_bytes	seq_residue_bytes	nsegments	templated_residues	atoms_by_source	rmsd_angstrom	max_axis_angstrom
+P02461	sequence	giant_repeat_protein	collagen_seq	dev	gzip9	1586	869	n/a																					
+P02461	sequence	giant_repeat_protein	collagen_seq	dev	bzip2	1586	894	n/a																					
+P02461	sequence	giant_repeat_protein	collagen_seq	dev	xz9e	1586	912	n/a																					
+P02461	sequence	giant_repeat_protein	collagen_seq	dev	zstd19	1586	837	n/a																					
+P02461	sequence	giant_repeat_protein	collagen_seq	dev	brotli	1586	812	n/a																					
+P02461	sequence	giant_repeat_protein	collagen_seq	dev	seq_full	1586	690	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	1466	1	85	593	0	0	0,0,0,0,0,0		
+P02461	sequence	giant_repeat_protein	collagen_seq	dev	seq_no_subst	1586	717	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	1466	1	85	620	0	0	0,0,0,0,0,0		
+P02461	sequence	giant_repeat_protein	collagen_seq	dev	seq_no_reduced	1586	691	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	1466	1	85	594	0	0	0,0,0,0,0,0		
+P02461	sequence	giant_repeat_protein	collagen_seq	dev	seq_no_tolerant	1586	689	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	1466	1	85	592	0	0	0,0,0,0,0,0		
+P02461	sequence	giant_repeat_protein	collagen_seq	dev	seq_no_copy	1586	721	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	1466	1	85	624	0	0	0,0,0,0,0,0		
+P02461	sequence	giant_repeat_protein	collagen_seq	dev	seq_low_order	1586	724	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	1466	1	85	627	0	0	0,0,0,0,0,0		
+P02461	sequence	giant_repeat_protein	collagen_seq	dev	seq_low_local	1586	723	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	1466	1	85	626	0	0	0,0,0,0,0,0		
+P02452	sequence	giant_repeat_protein	collagen_seq	dev	gzip9	1582	866	n/a																					
+P02452	sequence	giant_repeat_protein	collagen_seq	dev	bzip2	1582	868	n/a																					
+P02452	sequence	giant_repeat_protein	collagen_seq	dev	xz9e	1582	900	n/a																					
+P02452	sequence	giant_repeat_protein	collagen_seq	dev	zstd19	1582	823	n/a																					
+P02452	sequence	giant_repeat_protein	collagen_seq	dev	brotli	1582	804	n/a																					
+P02452	sequence	giant_repeat_protein	collagen_seq	dev	seq_full	1582	678	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	1464	1	84	582	0	0	0,0,0,0,0,0		
+P02452	sequence	giant_repeat_protein	collagen_seq	dev	seq_no_subst	1582	706	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	1464	1	84	610	0	0	0,0,0,0,0,0		
+P02452	sequence	giant_repeat_protein	collagen_seq	dev	seq_no_reduced	1582	679	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	1464	1	84	583	0	0	0,0,0,0,0,0		
+P02452	sequence	giant_repeat_protein	collagen_seq	dev	seq_no_tolerant	1582	678	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	1464	1	84	582	0	0	0,0,0,0,0,0		
+P02452	sequence	giant_repeat_protein	collagen_seq	dev	seq_no_copy	1582	708	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	1464	1	84	612	0	0	0,0,0,0,0,0		
+P02452	sequence	giant_repeat_protein	collagen_seq	dev	seq_low_order	1582	714	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	1464	1	84	618	0	0	0,0,0,0,0,0		
+P02452	sequence	giant_repeat_protein	collagen_seq	dev	seq_low_local	1582	711	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	1464	1	84	615	0	0	0,0,0,0,0,0		
+Q01484	sequence	giant_repeat_protein	ankyrin_giant	dev	gzip9	4097	2426	n/a																					
+Q01484	sequence	giant_repeat_protein	ankyrin_giant	dev	bzip2	4097	2393	n/a																					
+Q01484	sequence	giant_repeat_protein	ankyrin_giant	dev	xz9e	4097	2316	n/a																					
+Q01484	sequence	giant_repeat_protein	ankyrin_giant	dev	zstd19	4097	2218	n/a																					
+Q01484	sequence	giant_repeat_protein	ankyrin_giant	dev	brotli	4097	2178	n/a																					
+Q01484	sequence	giant_repeat_protein	ankyrin_giant	dev	seq_full	4097	2055	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	3957	1	68	1975	0	0	0,0,0,0,0,0		
+Q01484	sequence	giant_repeat_protein	ankyrin_giant	dev	seq_no_subst	4097	2078	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	3957	1	68	1998	0	0	0,0,0,0,0,0		
+Q01484	sequence	giant_repeat_protein	ankyrin_giant	dev	seq_no_reduced	4097	2068	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	3957	1	68	1988	0	0	0,0,0,0,0,0		
+Q01484	sequence	giant_repeat_protein	ankyrin_giant	dev	seq_no_tolerant	4097	2053	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	3957	1	68	1973	0	0	0,0,0,0,0,0		
+Q01484	sequence	giant_repeat_protein	ankyrin_giant	dev	seq_no_copy	4097	2096	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	3957	1	68	2016	0	0	0,0,0,0,0,0		
+Q01484	sequence	giant_repeat_protein	ankyrin_giant	dev	seq_low_order	4097	2108	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	3957	1	68	2028	0	0	0,0,0,0,0,0		
+Q01484	sequence	giant_repeat_protein	ankyrin_giant	dev	seq_low_local	4097	2099	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	3957	1	68	2019	0	0	0,0,0,0,0,0		
+Q8WZ42	sequence	giant_repeat_protein	titin	dev	gzip9	34993	19270	n/a																					
+Q8WZ42	sequence	giant_repeat_protein	titin	dev	bzip2	34993	18338	n/a																					
+Q8WZ42	sequence	giant_repeat_protein	titin	dev	xz9e	34993	16708	n/a																					
+Q8WZ42	sequence	giant_repeat_protein	titin	dev	zstd19	34993	17153	n/a																					
+Q8WZ42	sequence	giant_repeat_protein	titin	dev	brotli	34993	16511	n/a																					
+Q8WZ42	sequence	giant_repeat_protein	titin	dev	seq_full	34993	14127	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	34350	1	65	14050	0	0	0,0,0,0,0,0		
+Q8WZ42	sequence	giant_repeat_protein	titin	dev	seq_no_subst	34993	15189	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	34350	1	65	15112	0	0	0,0,0,0,0,0		
+Q8WZ42	sequence	giant_repeat_protein	titin	dev	seq_no_reduced	34993	14303	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	34350	1	65	14226	0	0	0,0,0,0,0,0		
+Q8WZ42	sequence	giant_repeat_protein	titin	dev	seq_no_tolerant	34993	14111	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	34350	1	65	14034	0	0	0,0,0,0,0,0		
+Q8WZ42	sequence	giant_repeat_protein	titin	dev	seq_no_copy	34993	16366	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	34350	1	65	16289	0	0	0,0,0,0,0,0		
+Q8WZ42	sequence	giant_repeat_protein	titin	dev	seq_low_order	34993	16701	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	34350	1	65	16624	0	0	0,0,0,0,0,0		
+Q8WZ42	sequence	giant_repeat_protein	titin	dev	seq_low_local	34993	16653	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	34350	1	65	16576	0	0	0,0,0,0,0,0		

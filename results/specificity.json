@@ -1,0 +1,446 @@
+{
+ "single_chain_by_stratum": {
+  "assembly": {
+   "samples": 4,
+   "s2": {
+    "families": 2,
+    "median": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+   },
+   "s3": {
+    "families": 2,
+    "median": 1.2506691928628078,
+    "ci_low": 0.9887428333902937,
+    "ci_high": 1.5125955523353218
+   }
+  },
+  "control": {
+   "samples": 8,
+   "s2": {
+    "families": 1,
+    "median": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+   },
+   "s3": {
+    "families": 1,
+    "median": 2.396245604112117,
+    "ci_low": 2.396245604112117,
+    "ci_high": 2.396245604112117
+   }
+  },
+  "pdb_random_monomer": {
+   "samples": 25,
+   "s2": {
+    "families": 25,
+    "median": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+   },
+   "s3": {
+    "families": 25,
+    "median": 1.0069380487505386,
+    "ci_low": 0.8310454849001947,
+    "ci_high": 1.2098092643051728
+   }
+  },
+  "repeat_curated": {
+   "samples": 44,
+   "s2": {
+    "families": 10,
+    "median": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.004623824821372209
+   },
+   "s3": {
+    "families": 10,
+    "median": 1.6562522375021853,
+    "ci_low": 1.081141188819943,
+    "ci_high": 1.842348103332239
+   }
+  },
+  "repeatsdb_random_afdb": {
+   "samples": 69,
+   "s2": {
+    "families": 9,
+    "median": 0.0028643915214038307,
+    "ci_low": 0.0,
+    "ci_high": 0.02644818963251805
+   },
+   "s3": {
+    "families": 9,
+    "median": 1.19165857048281,
+    "ci_low": 1.102438004463696,
+    "ci_high": 1.7406428545104102
+   }
+  },
+  "repeatsdb_random_pdb": {
+   "samples": 22,
+   "s2": {
+    "families": 16,
+    "median": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+   },
+   "s3": {
+    "families": 16,
+    "median": 1.3320700753400694,
+    "ci_low": 0.9976113221128236,
+    "ci_high": 1.6940285498956709
+   }
+  }
+ },
+ "repeat_vs_nonrepeat_single_chain": [
+  {
+   "coder": "s2",
+   "repeat_families": 35,
+   "other_families": 26,
+   "repeat_median": 0.0,
+   "other_median": 0.0,
+   "u": 562.5,
+   "p": 0.029329691293767925,
+   "auc": 0.6181318681318682
+  },
+  {
+   "coder": "s3",
+   "repeat_families": 35,
+   "other_families": 26,
+   "repeat_median": 1.3525452877600097,
+   "other_median": 1.0180027738875608,
+   "u": 584.0,
+   "p": 0.060925891332651305,
+   "auc": 0.6417582417582418
+  }
+ ],
+ "curated_families": {
+  "ankyrin": {
+   "samples": 7,
+   "median_chains": 2.0,
+   "dict": 29.20747137979514,
+   "s2_gain": 0.0,
+   "s3_gain": 1.9036233216847442
+  },
+  "antifreeze_analog": {
+   "samples": 4,
+   "median_chains": 2.0,
+   "dict": 32.488238527376126,
+   "s2_gain": 0.0,
+   "s3_gain": 2.920154956095189
+  },
+  "armadillo": {
+   "samples": 7,
+   "median_chains": 1.0,
+   "dict": 28.057806744120146,
+   "s2_gain": 0.0,
+   "s3_gain": 1.5349588719153928
+  },
+  "beta_solenoid": {
+   "samples": 10,
+   "median_chains": 1.0,
+   "dict": 29.907968142818667,
+   "s2_gain": 0.0,
+   "s3_gain": 0.9078324082457512
+  },
+  "coiled_coil": {
+   "samples": 14,
+   "median_chains": 3.0,
+   "dict": 29.531423058224878,
+   "s2_gain": 0.0,
+   "s3_gain": 2.484114033581697
+  },
+  "collagen": {
+   "samples": 11,
+   "median_chains": 3.0,
+   "dict": 34.31818181818182,
+   "s2_gain": 0.0,
+   "s3_gain": 1.4344534466728676
+  },
+  "heat": {
+   "samples": 8,
+   "median_chains": 2.5,
+   "dict": 27.326056373745466,
+   "s2_gain": 0.0,
+   "s3_gain": 5.623621256353239
+  },
+  "ig_fn3_tandem": {
+   "samples": 14,
+   "median_chains": 1.0,
+   "dict": 31.198812546494043,
+   "s2_gain": 0.0,
+   "s3_gain": 1.568238458745419
+  },
+  "kelch_propeller": {
+   "samples": 9,
+   "median_chains": 1.0,
+   "dict": 31.2546045503792,
+   "s2_gain": 0.0,
+   "s3_gain": 2.6289583748257295
+  },
+  "lrr": {
+   "samples": 10,
+   "median_chains": 2.0,
+   "dict": 29.599587156536742,
+   "s2_gain": 0.0,
+   "s3_gain": 2.5675098665053353
+  },
+  "other_closed": {
+   "samples": 8,
+   "median_chains": 1.5,
+   "dict": 31.364763407297204,
+   "s2_gain": 0.0,
+   "s3_gain": 1.2222884425020397
+  },
+  "silk_related": {
+   "samples": 4,
+   "median_chains": 6.0,
+   "dict": 27.490495268257085,
+   "s2_gain": 0.0,
+   "s3_gain": 5.629404465099985
+  },
+  "tpr": {
+   "samples": 9,
+   "median_chains": 2.0,
+   "dict": 29.8890756302521,
+   "s2_gain": 0.0,
+   "s3_gain": 2.414155045734001
+  }
+ },
+ "multi_chain_by_method": {
+  "X-ray": {
+   "samples": 154,
+   "dict": 28.743407578135173,
+   "s2": {
+    "families": 67,
+    "median": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.12696901162561058
+   },
+   "s3": {
+    "families": 67,
+    "median": 5.90763631800214,
+    "ci_low": 4.864187586700675,
+    "ci_high": 6.565073807344913
+   }
+  },
+  "EM": {
+   "samples": 29,
+   "dict": 25.161561609086665,
+   "s2": {
+    "families": 10,
+    "median": 25.92316650120688,
+    "ci_low": 0.0024106218133238913,
+    "ci_high": 60.26795842877174
+   },
+   "s3": {
+    "families": 10,
+    "median": 39.13840540752186,
+    "ci_low": 4.03575972823165,
+    "ci_high": 57.3058777143124
+   }
+  },
+  "NMR": {
+   "samples": 9,
+   "dict": 21.679658605974396,
+   "s2": {
+    "families": 8,
+    "median": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+   },
+   "s3": {
+    "families": 8,
+    "median": 6.854672178041026,
+    "ci_low": 4.789384795656204,
+    "ci_high": 20.668549905838052
+   }
+  },
+  "other": {
+   "samples": 1,
+   "dict": 38.43777919591576,
+   "s2": {
+    "families": 1,
+    "median": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+   },
+   "s3": {
+    "families": 1,
+    "median": 1.4344534466728676,
+    "ci_low": 1.4344534466728676,
+    "ci_high": 1.4344534466728676
+   }
+  }
+ },
+ "multi_chain_by_count": {
+  "2-3": {
+   "samples": 99,
+   "dict": 29.488992661774518,
+   "s2_gain": 0.0,
+   "s3_gain": 4.102564102564099
+  },
+  "4-11": {
+   "samples": 56,
+   "dict": 27.679503572151724,
+   "s2_gain": 0.0,
+   "s3_gain": 6.706442590622869
+  },
+  "12-59": {
+   "samples": 24,
+   "dict": 25.30840895985999,
+   "s2_gain": 0.9786034568473267,
+   "s3_gain": 12.845737141233197
+  },
+  "60-1000000000": {
+   "samples": 14,
+   "dict": 25.424019300966158,
+   "s2_gain": 0.055741321907293306,
+   "s3_gain": 9.196442361611101
+  }
+ },
+ "per_sample_large": [
+  {
+   "id": "36ZA",
+   "stratum": "giant",
+   "method": "EM",
+   "chains": 2888.0,
+   "atoms": 11167649.0,
+   "delta": 36.33,
+   "dict": 23.26,
+   "s2": 3.94,
+   "s3": 7.13
+  },
+  {
+   "id": "9FQR",
+   "stratum": "giant",
+   "method": "EM",
+   "chains": 1574.0,
+   "atoms": 4527463.0,
+   "delta": 36.29,
+   "dict": 26.24,
+   "s2": 25.51,
+   "s3": 23.22
+  },
+  {
+   "id": "8GLV",
+   "stratum": "giant",
+   "method": "EM",
+   "chains": 1177.0,
+   "atoms": 3968189.0,
+   "delta": 36.29,
+   "dict": 25.16,
+   "s2": 25.06,
+   "s3": 21.6
+  },
+  {
+   "id": "8CKB",
+   "stratum": "giant",
+   "method": "EM",
+   "chains": 1445.0,
+   "atoms": 3871365.0,
+   "delta": 36.35,
+   "dict": 25.11,
+   "s2": 5.91,
+   "s3": 8.34
+  },
+  {
+   "id": "9MJN",
+   "stratum": "giant",
+   "method": "EM",
+   "chains": 1996.0,
+   "atoms": 3819839.0,
+   "delta": 36.35,
+   "dict": 24.14,
+   "s2": 4.24,
+   "s3": 7.01
+  },
+  {
+   "id": "7Y7A",
+   "stratum": "giant",
+   "method": "EM",
+   "chains": 1792.0,
+   "atoms": 2499256.0,
+   "delta": 36.42,
+   "dict": 26.2,
+   "s2": 13.67,
+   "s3": 14.33
+  },
+  {
+   "id": "3J3Q",
+   "stratum": "giant",
+   "method": "EM",
+   "chains": 1356.0,
+   "atoms": 2440800.0,
+   "delta": 36.06,
+   "dict": 29.95,
+   "s2": 29.95,
+   "s3": 29.08
+  },
+  {
+   "id": "3J3Y",
+   "stratum": "giant",
+   "method": "EM",
+   "chains": 1176.0,
+   "atoms": 2116800.0,
+   "delta": 36.36,
+   "dict": 26.85,
+   "s2": 26.85,
+   "s3": 25.0
+  },
+  {
+   "id": "4V88",
+   "stratum": "assembly",
+   "method": "X-ray",
+   "chains": 154.0,
+   "atoms": 416785.0,
+   "delta": 36.2,
+   "dict": 27.63,
+   "s2": 27.62,
+   "s3": 27.07
+  },
+  {
+   "id": "4Y4O",
+   "stratum": "assembly",
+   "method": "X-ray",
+   "chains": 100.0,
+   "atoms": 298502.0,
+   "delta": 36.52,
+   "dict": 26.74,
+   "s2": 26.72,
+   "s3": 25.87
+  },
+  {
+   "id": "4V6X",
+   "stratum": "assembly",
+   "method": "EM",
+   "chains": 84.0,
+   "atoms": 237685.0,
+   "delta": 36.13,
+   "dict": 25.6,
+   "s2": 25.6,
+   "s3": 25.4
+  },
+  {
+   "id": "6QZP",
+   "stratum": "assembly",
+   "method": "EM",
+   "chains": 76.0,
+   "atoms": 219527.0,
+   "delta": 36.15,
+   "dict": 25.25,
+   "s2": 25.25,
+   "s3": 25.09
+  },
+  {
+   "id": "4UG0",
+   "stratum": "assembly",
+   "method": "EM",
+   "chains": 76.0,
+   "atoms": 218776.0,
+   "delta": 36.09,
+   "dict": 25.16,
+   "s2": 25.16,
+   "s3": 25.03
+  }
+ ]
+}

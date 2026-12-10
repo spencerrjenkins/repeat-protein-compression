@@ -1,0 +1,229 @@
+id	kind	stratum	family	split	method	file_bytes	output_bytes	verified	format	coder_used	n_atoms	n_residues	n_polymer_chains	text_bytes	dict_bytes	exception_bytes	meta_bytes	bfactor_bytes	segment_bytes	coord_bytes	seq_residues	seq_sequences	seq_header_bytes	seq_residue_bytes	nsegments	templated_residues	atoms_by_source	rmsd_angstrom	max_axis_angstrom
+1V4F	structure	repeat_curated	collagen	test	gzip9	61665	15841	n/a																					
+1V4F	structure	repeat_curated	collagen	test	bzip2	61665	14139	n/a																					
+1V4F	structure	repeat_curated	collagen	test	xz9e	61665	12148	n/a																					
+1V4F	structure	repeat_curated	collagen	test	zstd19	61665	13953	n/a																					
+1V4F	structure	repeat_curated	collagen	test	brotli	61665	12012	n/a																					
+1V4F	structure	repeat_curated	collagen	test	delta	61665	10443	exact	cif	delta	182	70	0	8890	119	8	111	261	6	943	0	0	0	0	0	0	182,0,0,0,0,0		
+1V4F	structure	repeat_curated	collagen	test	dict	61665	10324	exact	cif	dict	182	70	0	8890	119	8	111	261	6	824	0	0	0	0	0	0	28,0,0,0,105,49		
+1V4F	structure	repeat_curated	collagen	test	s1	61665	10444	exact	cif	s1	182	70	0	8890	119	8	111	261	6	944	0	0	0	0	0	0	181,1,0,0,0,0		
+1V4F	structure	repeat_curated	collagen	test	s2	61665	10324	exact	cif	dict	182	70	0	8890	119	8	111	261	6	824	0	0	0	0	0	0	0,0,0,0,0,0		
+1V4F	structure	repeat_curated	collagen	test	s3	61665	10324	exact	cif	dict	182	70	0	8890	119	8	111	261	6	824	0	0	0	0	0	0	0,0,0,0,0,0		
+1V4F	structure	repeat_curated	collagen	test	dict_e50	61665	9855	bound_ok	cif	dict	182	70	0	8890	119	8	111	261	6	355	0	0	0	0	0	0	28,0,0,0,105,49	0.050448	0.05
+1V4F	structure	repeat_curated	collagen	test	dict_e100	61665	9812	bound_ok	cif	dict	182	70	0	8890	119	8	111	261	6	312	0	0	0	0	0	0	29,0,0,0,102,51	0.098101	0.1
+1V4F	structure	repeat_curated	collagen	test	dict_e500	61665	9716	bound_ok	cif	dict	182	70	0	8890	119	8	111	261	6	215	0	0	0	0	0	0	28,0,0,0,105,49	0.505798	0.5
+1V4F	structure	repeat_curated	collagen	test	s2_e50	61665	9855	bound_ok	cif	dict	182	70	0	8890	119	8	111	261	6	355	0	0	0	0	0	0	0,0,0,0,0,0	0.050448	0.05
+1V4F	structure	repeat_curated	collagen	test	s2_e100	61665	9812	bound_ok	cif	dict	182	70	0	8890	119	8	111	261	6	312	0	0	0	0	0	0	0,0,0,0,0,0	0.098101	0.1
+1V4F	structure	repeat_curated	collagen	test	s2_e500	61665	9716	bound_ok	cif	dict	182	70	0	8890	119	8	111	261	6	215	0	0	0	0	0	0	0,0,0,0,0,0	0.505798	0.5
+1V4F	structure	repeat_curated	collagen	test	s3_e50	61665	9855	bound_ok	cif	dict	182	70	0	8890	119	8	111	261	6	355	0	0	0	0	0	0	0,0,0,0,0,0	0.050448	0.05
+1V4F	structure	repeat_curated	collagen	test	s3_e100	61665	9811	bound_ok	cif	s3	182	70	0	8890	119	8	111	261	11	306	0	0	0	0	2	10	28,0,59,0,46,49	0.10093	0.1
+1V4F	structure	repeat_curated	collagen	test	s3_e500	61665	9716	bound_ok	cif	dict	182	70	0	8890	119	8	111	261	6	215	0	0	0	0	0	0	0,0,0,0,0,0	0.505798	0.5
+1BD8	structure	repeat_curated	ankyrin	test	gzip9	180282	46157	n/a																					
+1BD8	structure	repeat_curated	ankyrin	test	bzip2	180282	38032	n/a																					
+1BD8	structure	repeat_curated	ankyrin	test	xz9e	180282	30008	n/a																					
+1BD8	structure	repeat_curated	ankyrin	test	zstd19	180282	36514	n/a																					
+1BD8	structure	repeat_curated	ankyrin	test	brotli	180282	30523	n/a																					
+1BD8	structure	repeat_curated	ankyrin	test	delta	180282	19924	exact	cif	delta	1363	351	1	10153	659	8	475	1840	6	6675	0	0	0	0	0	0	1363,0,0,0,0,0		
+1BD8	structure	repeat_curated	ankyrin	test	dict	180282	19045	exact	cif	dict	1363	351	1	10153	659	8	475	1840	6	5796	0	0	0	0	0	0	139,0,0,0,1029,195		
+1BD8	structure	repeat_curated	ankyrin	test	s1	180282	19917	exact	cif	s1	1363	351	1	10153	659	8	475	1840	6	6668	0	0	0	0	0	0	1363,0,0,0,0,0		
+1BD8	structure	repeat_curated	ankyrin	test	s2	180282	19044	exact	cif	s2	1363	351	1	10153	659	8	475	1840	27	5774	0	0	0	0	1	6	123,0,0,30,1015,195		
+1BD8	structure	repeat_curated	ankyrin	test	s3	180282	18950	exact	cif	s3	1363	351	1	10153	659	8	475	1840	12	5695	0	0	0	0	2	141	65,0,772,0,331,195		
+1BD8	structure	repeat_curated	ankyrin	test	dict_e50	180282	15717	bound_ok	cif	dict	1363	351	1	10153	659	8	475	1840	6	2468	0	0	0	0	0	0	139,0,0,0,1029,195	0.050124	0.05
+1BD8	structure	repeat_curated	ankyrin	test	dict_e100	180282	15357	bound_ok	cif	dict	1363	351	1	10153	659	8	475	1840	6	2108	0	0	0	0	0	0	139,0,0,0,1029,195	0.100334	0.1
+1BD8	structure	repeat_curated	ankyrin	test	dict_e500	180282	14730	bound_ok	cif	dict	1363	351	1	10153	659	8	475	1840	6	1480	0	0	0	0	0	0	139,0,0,0,1026,198	0.499072	0.5
+1BD8	structure	repeat_curated	ankyrin	test	s2_e50	180282	15717	bound_ok	cif	dict	1363	351	1	10153	659	8	475	1840	6	2468	0	0	0	0	0	0	0,0,0,0,0,0	0.050124	0.05
+1BD8	structure	repeat_curated	ankyrin	test	s2_e100	180282	15357	bound_ok	cif	dict	1363	351	1	10153	659	8	475	1840	6	2108	0	0	0	0	0	0	0,0,0,0,0,0	0.100334	0.1
+1BD8	structure	repeat_curated	ankyrin	test	s2_e500	180282	14721	bound_ok	cif	s2	1363	351	1	10153	659	8	475	1840	46	1431	0	0	0	0	2	52	139,0,0,307,719,198	0.498461	0.5
+1BD8	structure	repeat_curated	ankyrin	test	s3_e50	180282	15697	bound_ok	cif	s3	1363	351	1	10153	659	8	475	1840	10	2444	0	0	0	0	1	151	65,0,809,0,294,195	0.051118	0.05
+1BD8	structure	repeat_curated	ankyrin	test	s3_e100	180282	15325	bound_ok	cif	s3	1363	351	1	10153	659	8	475	1840	10	2072	0	0	0	0	1	151	65,0,809,0,294,195	0.099945	0.1
+1BD8	structure	repeat_curated	ankyrin	test	s3_e500	180282	14730	bound_ok	cif	dict	1363	351	1	10153	659	8	475	1840	6	1480	0	0	0	0	0	0	0,0,0,0,0,0	0.499072	0.5
+2RN2	structure	control	control_test	test	gzip9	194220	48796	n/a																					
+2RN2	structure	control	control_test	test	bzip2	194220	40508	n/a																					
+2RN2	structure	control	control_test	test	xz9e	194220	31672	n/a																					
+2RN2	structure	control	control_test	test	zstd19	194220	38821	n/a																					
+2RN2	structure	control	control_test	test	brotli	194220	32713	n/a																					
+2RN2	structure	control	control_test	test	delta	194220	20861	exact	cif	delta	1463	380	1	10333	710	8	529	1994	6	7173	0	0	0	0	0	0	1463,0,0,0,0,0		
+2RN2	structure	control	control_test	test	dict	194220	20047	exact	cif	dict	1463	380	1	10333	710	8	529	1994	6	6359	0	0	0	0	0	0	171,0,0,0,1067,225		
+2RN2	structure	control	control_test	test	s1	194220	20856	exact	cif	s1	1463	380	1	10333	710	8	529	1994	6	7168	0	0	0	0	0	0	1463,0,0,0,0,0		
+2RN2	structure	control	control_test	test	s2	194220	20047	exact	cif	dict	1463	380	1	10333	710	8	529	1994	6	6359	0	0	0	0	0	0	0,0,0,0,0,0		
+2RN2	structure	control	control_test	test	s3	194220	19949	exact	cif	s3	1463	380	1	10333	710	8	529	1994	23	6244	0	0	0	0	6	126	97,0,686,0,457,223		
+2RN2	structure	control	control_test	test	dict_e50	194220	16438	bound_ok	cif	dict	1463	380	1	10333	710	8	529	1994	6	2750	0	0	0	0	0	0	171,0,0,0,1067,225	0.050266	0.05
+2RN2	structure	control	control_test	test	dict_e100	194220	16045	bound_ok	cif	dict	1463	380	1	10333	710	8	529	1994	6	2357	0	0	0	0	0	0	171,0,0,0,1067,225	0.100104	0.1
+2RN2	structure	control	control_test	test	dict_e500	194220	15295	bound_ok	cif	dict	1463	380	1	10333	710	8	529	1994	6	1606	0	0	0	0	0	0	171,0,0,0,1066,226	0.504119	0.5
+2RN2	structure	control	control_test	test	s2_e50	194220	16438	bound_ok	cif	dict	1463	380	1	10333	710	8	529	1994	6	2750	0	0	0	0	0	0	0,0,0,0,0,0	0.050266	0.05
+2RN2	structure	control	control_test	test	s2_e100	194220	16045	bound_ok	cif	dict	1463	380	1	10333	710	8	529	1994	6	2357	0	0	0	0	0	0	0,0,0,0,0,0	0.100104	0.1
+2RN2	structure	control	control_test	test	s2_e500	194220	15295	bound_ok	cif	dict	1463	380	1	10333	710	8	529	1994	6	1606	0	0	0	0	0	0	0,0,0,0,0,0	0.504119	0.5
+2RN2	structure	control	control_test	test	s3_e50	194220	16390	bound_ok	cif	s3	1463	380	1	10333	710	8	529	1994	10	2698	0	0	0	0	1	143	97,0,788,0,355,223	0.050886	0.05
+2RN2	structure	control	control_test	test	s3_e100	194220	15988	bound_ok	cif	s3	1463	380	1	10333	710	8	529	1994	10	2296	0	0	0	0	1	147	97,0,807,0,336,223	0.100919	0.1
+2RN2	structure	control	control_test	test	s3_e500	194220	15276	bound_ok	cif	s3	1463	380	1	10333	710	8	529	1994	10	1583	0	0	0	0	1	149	97,0,818,0,325,223	0.501319	0.5
+2PNE	structure	repeat_curated	antifreeze_analog	test	gzip9	142250	36905	n/a																					
+2PNE	structure	repeat_curated	antifreeze_analog	test	bzip2	142250	31131	n/a																					
+2PNE	structure	repeat_curated	antifreeze_analog	test	xz9e	142250	25404	n/a																					
+2PNE	structure	repeat_curated	antifreeze_analog	test	zstd19	142250	29004	n/a																					
+2PNE	structure	repeat_curated	antifreeze_analog	test	brotli	142250	25667	n/a																					
+2PNE	structure	repeat_curated	antifreeze_analog	test	delta	142250	19626	exact	cif	delta	566	194	1	15310	424	8	273	667	6	2831	0	0	0	0	0	0	566,0,0,0,0,0		
+2PNE	structure	repeat_curated	antifreeze_analog	test	dict	142250	19297	exact	cif	dict	566	194	1	15310	424	8	273	667	6	2502	0	0	0	0	0	0	93,0,0,0,360,113		
+2PNE	structure	repeat_curated	antifreeze_analog	test	s1	142250	19623	exact	cif	s1	566	194	1	15310	424	8	273	667	6	2828	0	0	0	0	0	0	565,1,0,0,0,0		
+2PNE	structure	repeat_curated	antifreeze_analog	test	s2	142250	19297	exact	cif	dict	566	194	1	15310	424	8	273	667	6	2502	0	0	0	0	0	0	0,0,0,0,0,0		
+2PNE	structure	repeat_curated	antifreeze_analog	test	s3	142250	19252	exact	cif	s3	566	194	1	15310	424	8	273	667	15	2448	0	0	0	0	3	64	51,0,277,0,127,111		
+2PNE	structure	repeat_curated	antifreeze_analog	test	dict_e50	142250	17897	bound_ok	cif	dict	566	194	1	15310	424	8	273	667	6	1102	0	0	0	0	0	0	93,0,0,0,360,113	0.050906	0.05
+2PNE	structure	repeat_curated	antifreeze_analog	test	dict_e100	142250	17748	bound_ok	cif	dict	566	194	1	15310	424	8	273	667	6	953	0	0	0	0	0	0	93,0,0,0,360,113	0.100107	0.1
+2PNE	structure	repeat_curated	antifreeze_analog	test	dict_e500	142250	17475	bound_ok	cif	dict	566	194	1	15310	424	8	273	667	6	679	0	0	0	0	0	0	93,0,0,0,360,113	0.505586	0.5
+2PNE	structure	repeat_curated	antifreeze_analog	test	s2_e50	142250	17897	bound_ok	cif	dict	566	194	1	15310	424	8	273	667	6	1102	0	0	0	0	0	0	0,0,0,0,0,0	0.050906	0.05
+2PNE	structure	repeat_curated	antifreeze_analog	test	s2_e100	142250	17748	bound_ok	cif	dict	566	194	1	15310	424	8	273	667	6	953	0	0	0	0	0	0	0,0,0,0,0,0	0.100107	0.1
+2PNE	structure	repeat_curated	antifreeze_analog	test	s2_e500	142250	17451	bound_ok	cif	s2	566	194	1	15310	424	8	273	667	27	634	0	0	0	0	1	39	88,0,0,172,193,113	0.494879	0.5
+2PNE	structure	repeat_curated	antifreeze_analog	test	s3_e50	142250	17869	bound_ok	cif	s3	566	194	1	15310	424	8	273	667	9	1071	0	0	0	0	1	78	52,0,331,0,72,111	0.051374	0.05
+2PNE	structure	repeat_curated	antifreeze_analog	test	s3_e100	142250	17733	bound_ok	cif	s3	566	194	1	15310	424	8	273	667	9	935	0	0	0	0	1	77	52,0,326,0,77,111	0.100331	0.1
+2PNE	structure	repeat_curated	antifreeze_analog	test	s3_e500	142250	17463	bound_ok	cif	s3	566	194	1	15310	424	8	273	667	9	664	0	0	0	0	1	78	52,0,331,0,72,111	0.501557	0.5
+2RJM	structure	repeat_curated	ig_fn3_tandem	test	gzip9	291186	74839	n/a																					
+2RJM	structure	repeat_curated	ig_fn3_tandem	test	bzip2	291186	62107	n/a																					
+2RJM	structure	repeat_curated	ig_fn3_tandem	test	xz9e	291186	47840	n/a																					
+2RJM	structure	repeat_curated	ig_fn3_tandem	test	zstd19	291186	58719	n/a																					
+2RJM	structure	repeat_curated	ig_fn3_tandem	test	brotli	291186	49407	n/a																					
+2RJM	structure	repeat_curated	ig_fn3_tandem	test	delta	291186	29616	exact	cif	delta	2392	489	1	13422	849	8	659	3037	6	11527	0	0	0	0	0	0	2392,0,0,0,0,0		
+2RJM	structure	repeat_curated	ig_fn3_tandem	test	dict	291186	27677	exact	cif	dict	2392	489	1	13422	849	8	659	3037	6	9588	0	0	0	0	0	0	170,0,0,0,2016,206		
+2RJM	structure	repeat_curated	ig_fn3_tandem	test	s1	291186	29606	exact	cif	s1	2392	489	1	13422	849	8	659	3037	6	11517	0	0	0	0	0	0	2392,0,0,0,0,0		
+2RJM	structure	repeat_curated	ig_fn3_tandem	test	s2	291186	27677	exact	cif	dict	2392	489	1	13422	849	8	659	3037	6	9588	0	0	0	0	0	0	0,0,0,0,0,0		
+2RJM	structure	repeat_curated	ig_fn3_tandem	test	s3	291186	27531	exact	cif	s3	2392	489	1	13422	849	8	659	3037	25	9423	0	0	0	0	7	224	136,0,1355,0,695,206		
+2RJM	structure	repeat_curated	ig_fn3_tandem	test	dict_e50	291186	21972	bound_ok	cif	dict	2392	489	1	13422	849	8	659	3037	6	3883	0	0	0	0	0	0	170,0,0,0,2016,206	0.050517	0.05
+2RJM	structure	repeat_curated	ig_fn3_tandem	test	dict_e100	291186	21455	bound_ok	cif	dict	2392	489	1	13422	849	8	659	3037	6	3366	0	0	0	0	0	0	170,0,0,0,2016,206	0.100778	0.1
+2RJM	structure	repeat_curated	ig_fn3_tandem	test	dict_e500	291186	20496	bound_ok	cif	dict	2392	489	1	13422	849	8	659	3037	6	2406	0	0	0	0	0	0	170,0,0,0,2016,206	0.499631	0.5
+2RJM	structure	repeat_curated	ig_fn3_tandem	test	s2_e50	291186	21972	bound_ok	cif	dict	2392	489	1	13422	849	8	659	3037	6	3883	0	0	0	0	0	0	0,0,0,0,0,0	0.050517	0.05
+2RJM	structure	repeat_curated	ig_fn3_tandem	test	s2_e100	291186	21455	bound_ok	cif	dict	2392	489	1	13422	849	8	659	3037	6	3366	0	0	0	0	0	0	0,0,0,0,0,0	0.100778	0.1
+2RJM	structure	repeat_curated	ig_fn3_tandem	test	s2_e500	291186	20397	bound_ok	cif	s2	2392	489	1	13422	849	8	659	3037	50	2263	0	0	0	0	2	117	170,0,0,718,1298,206	0.501384	0.5
+2RJM	structure	repeat_curated	ig_fn3_tandem	test	s3_e50	291186	21972	bound_ok	cif	dict	2392	489	1	13422	849	8	659	3037	6	3883	0	0	0	0	0	0	0,0,0,0,0,0	0.050517	0.05
+2RJM	structure	repeat_curated	ig_fn3_tandem	test	s3_e100	291186	21455	bound_ok	cif	dict	2392	489	1	13422	849	8	659	3037	6	3366	0	0	0	0	0	0	0,0,0,0,0,0	0.100778	0.1
+2RJM	structure	repeat_curated	ig_fn3_tandem	test	s3_e500	291186	20494	bound_ok	cif	s3	2392	489	1	13422	849	8	659	3037	10	2400	0	0	0	0	1	251	136,0,1385,0,665,206	0.494332	0.5
+3BOI	structure	repeat_curated	antifreeze_analog	test	gzip9	220692	56602	n/a																					
+3BOI	structure	repeat_curated	antifreeze_analog	test	bzip2	220692	47462	n/a																					
+3BOI	structure	repeat_curated	antifreeze_analog	test	xz9e	220692	37568	n/a																					
+3BOI	structure	repeat_curated	antifreeze_analog	test	zstd19	220692	43092	n/a																					
+3BOI	structure	repeat_curated	antifreeze_analog	test	brotli	220692	38503	n/a																					
+3BOI	structure	repeat_curated	antifreeze_analog	test	delta	220692	26693	exact	cif	delta	1119	351	2	18853	540	8	467	1308	6	5404	0	0	0	0	0	0	1119,0,0,0,0,0		
+3BOI	structure	repeat_curated	antifreeze_analog	test	dict	220692	25768	exact	cif	dict	1119	351	2	18853	540	8	467	1308	6	4479	0	0	0	0	0	0	126,0,0,0,801,192		
+3BOI	structure	repeat_curated	antifreeze_analog	test	s1	220692	26494	exact	cif	s1	1119	351	2	18853	540	8	467	1308	6	5205	0	0	0	0	0	0	788,331,0,0,0,0		
+3BOI	structure	repeat_curated	antifreeze_analog	test	s2	220692	25768	exact	cif	s2	1119	351	2	18853	540	8	467	1308	28	4457	0	0	0	0	1	19	124,0,0,19,801,175		
+3BOI	structure	repeat_curated	antifreeze_analog	test	s3	220692	25584	exact	cif	s3	1119	351	2	18853	540	8	467	1308	23	4278	0	0	0	0	6	298	78,0,689,0,162,190		
+3BOI	structure	repeat_curated	antifreeze_analog	test	dict_e50	220692	23182	bound_ok	cif	dict	1119	351	2	18853	540	8	467	1308	6	1893	0	0	0	0	0	0	126,0,0,0,801,192	0.049967	0.05
+3BOI	structure	repeat_curated	antifreeze_analog	test	dict_e100	220692	22952	bound_ok	cif	dict	1119	351	2	18853	540	8	467	1308	6	1663	0	0	0	0	0	0	126,0,0,0,801,192	0.102039	0.1
+3BOI	structure	repeat_curated	antifreeze_analog	test	dict_e500	220692	22474	bound_ok	cif	dict	1119	351	2	18853	540	8	467	1308	6	1184	0	0	0	0	0	0	126,0,0,0,801,192	0.495094	0.5
+3BOI	structure	repeat_curated	antifreeze_analog	test	s2_e50	220692	23182	bound_ok	cif	dict	1119	351	2	18853	540	8	467	1308	6	1893	0	0	0	0	0	0	0,0,0,0,0,0	0.049967	0.05
+3BOI	structure	repeat_curated	antifreeze_analog	test	s2_e100	220692	22952	bound_ok	cif	dict	1119	351	2	18853	540	8	467	1308	6	1663	0	0	0	0	0	0	0,0,0,0,0,0	0.102039	0.1
+3BOI	structure	repeat_curated	antifreeze_analog	test	s2_e500	220692	22353	bound_ok	cif	s2	1119	351	2	18853	540	8	467	1308	26	1043	0	0	0	0	1	81	121,0,0,452,358,188	0.500617	0.5
+3BOI	structure	repeat_curated	antifreeze_analog	test	s3_e50	220692	23063	bound_ok	cif	s3	1119	351	2	18853	540	8	467	1308	18	1762	0	0	0	0	4	316	78,0,780,0,71,190	0.050501	0.05
+3BOI	structure	repeat_curated	antifreeze_analog	test	s3_e100	220692	22845	bound_ok	cif	s3	1119	351	2	18853	540	8	467	1308	18	1544	0	0	0	0	4	316	78,0,780,0,71,190	0.100136	0.1
+3BOI	structure	repeat_curated	antifreeze_analog	test	s3_e500	220692	22467	bound_ok	cif	s3	1119	351	2	18853	540	8	467	1308	15	1168	0	0	0	0	3	219	80,0,780,0,71,188	0.499959	0.5
+1CWP	structure	assembly	capsid	test	gzip9	450860	101915	n/a																					
+1CWP	structure	assembly	capsid	test	bzip2	450860	82304	n/a																					
+1CWP	structure	assembly	capsid	test	xz9e	450860	59552	n/a																					
+1CWP	structure	assembly	capsid	test	zstd19	450860	75151	n/a																					
+1CWP	structure	assembly	capsid	test	brotli	450860	63915	n/a																					
+1CWP	structure	assembly	capsid	test	delta	450860	36172	exact	cif	delta	3784	487	3	17297	520	8	718	12	6	17503	0	0	0	0	0	0	3784,0,0,0,0,0		
+1CWP	structure	assembly	capsid	test	dict	450860	32323	exact	cif	dict	3784	487	3	17297	520	8	718	12	6	13655	0	0	0	0	0	0	221,0,0,0,3545,18		
+1CWP	structure	assembly	capsid	test	s1	450860	36161	exact	cif	s1	3784	487	3	17297	520	8	718	12	6	17492	0	0	0	0	0	0	3783,1,0,0,0,0		
+1CWP	structure	assembly	capsid	test	s2	450860	32323	exact	cif	dict	3784	487	3	17297	520	8	718	12	6	13655	0	0	0	0	0	0	0,0,0,0,0,0		
+1CWP	structure	assembly	capsid	test	s3	450860	31520	exact	cif	s3	3784	487	3	17297	520	8	718	12	28	12830	0	0	0	0	7	422	166,0,2917,0,685,16		
+1CWP	structure	assembly	capsid	test	dict_e50	450860	23656	bound_ok	cif	dict	3784	487	3	17297	520	8	718	12	6	4988	0	0	0	0	0	0	220,0,0,0,3548,16	0.050271	0.05
+1CWP	structure	assembly	capsid	test	dict_e100	450860	22923	bound_ok	cif	dict	3784	487	3	17297	520	8	718	12	6	4255	0	0	0	0	0	0	220,0,0,0,3546,18	0.100032	0.1
+1CWP	structure	assembly	capsid	test	dict_e500	450860	21674	bound_ok	cif	dict	3784	487	3	17297	520	8	718	12	6	3005	0	0	0	0	0	0	221,0,0,0,3545,18	0.498334	0.5
+1CWP	structure	assembly	capsid	test	s2_e50	450860	23656	bound_ok	cif	dict	3784	487	3	17297	520	8	718	12	6	4988	0	0	0	0	0	0	0,0,0,0,0,0	0.050271	0.05
+1CWP	structure	assembly	capsid	test	s2_e100	450860	22847	bound_ok	cif	s2	3784	487	3	17297	520	8	718	12	74	4111	0	0	0	0	3	201	220,0,0,1484,2064,16	0.100488	0.1
+1CWP	structure	assembly	capsid	test	s2_e500	450860	21062	bound_ok	cif	s2	3784	487	3	17297	520	8	718	12	53	2346	0	0	0	0	2	313	217,0,0,2348,1205,14	0.495159	0.5
+1CWP	structure	assembly	capsid	test	s3_e50	450860	23197	bound_ok	cif	s3	3784	487	3	17297	520	8	718	12	20	4515	0	0	0	0	4	454	165,0,3092,0,513,14	0.050216	0.05
+1CWP	structure	assembly	capsid	test	s3_e100	450860	22743	bound_ok	cif	s3	3784	487	3	17297	520	8	718	12	22	4059	0	0	0	0	4	458	165,0,2833,0,772,14	0.099464	0.1
+1CWP	structure	assembly	capsid	test	s3_e500	450860	21633	bound_ok	cif	s3	3784	487	3	17297	520	8	718	12	22	2948	0	0	0	0	4	458	165,0,2833,0,772,14	0.501826	0.5
+6BL7	structure	repeatsdb_random_pdb	rdb_2.2	test	gzip9	369721	96735	n/a																					
+6BL7	structure	repeatsdb_random_pdb	rdb_2.2	test	bzip2	369721	78301	n/a																					
+6BL7	structure	repeatsdb_random_pdb	rdb_2.2	test	xz9e	369721	60268	n/a																					
+6BL7	structure	repeatsdb_random_pdb	rdb_2.2	test	zstd19	369721	71958	n/a																					
+6BL7	structure	repeatsdb_random_pdb	rdb_2.2	test	brotli	369721	61636	n/a																					
+6BL7	structure	repeatsdb_random_pdb	rdb_2.2	test	delta	369721	43990	exact	cif	delta	1717	222	2	32424	455	8	426	2680	6	7885	0	0	0	0	0	0	1717,0,0,0,0,0		
+6BL7	structure	repeatsdb_random_pdb	rdb_2.2	test	dict	369721	41770	exact	cif	dict	1717	222	2	32424	455	8	426	2680	6	5665	0	0	0	0	0	0	135,0,0,0,1557,25		
+6BL7	structure	repeatsdb_random_pdb	rdb_2.2	test	s1	369721	43989	exact	cif	s1	1717	222	2	32424	455	8	426	2680	6	7884	0	0	0	0	0	0	1716,1,0,0,0,0		
+6BL7	structure	repeatsdb_random_pdb	rdb_2.2	test	s2	369721	41770	exact	cif	dict	1717	222	2	32424	455	8	426	2680	6	5665	0	0	0	0	0	0	0,0,0,0,0,0		
+6BL7	structure	repeatsdb_random_pdb	rdb_2.2	test	s3	369721	41561	exact	cif	s3	1717	222	2	32424	455	8	426	2680	20	5442	0	0	0	0	5	176	52,0,1267,0,373,25		
+6BL7	structure	repeatsdb_random_pdb	rdb_2.2	test	dict_e50	369721	38307	bound_ok	cif	dict	1717	222	2	32424	455	8	426	2680	6	2202	0	0	0	0	0	0	135,0,0,0,1557,25	0.050087	0.05
+6BL7	structure	repeatsdb_random_pdb	rdb_2.2	test	dict_e100	369721	38047	bound_ok	cif	dict	1717	222	2	32424	455	8	426	2680	6	1942	0	0	0	0	0	0	135,0,0,0,1557,25	0.101297	0.1
+6BL7	structure	repeatsdb_random_pdb	rdb_2.2	test	dict_e500	369721	37524	bound_ok	cif	dict	1717	222	2	32424	455	8	426	2680	6	1418	0	0	0	0	0	0	135,0,0,0,1557,25	0.50238	0.5
+6BL7	structure	repeatsdb_random_pdb	rdb_2.2	test	s2_e50	369721	38307	bound_ok	cif	dict	1717	222	2	32424	455	8	426	2680	6	2202	0	0	0	0	0	0	0,0,0,0,0,0	0.050087	0.05
+6BL7	structure	repeatsdb_random_pdb	rdb_2.2	test	s2_e100	369721	38015	bound_ok	cif	s2	1717	222	2	32424	455	8	426	2680	47	1869	0	0	0	0	2	25	61,0,0,153,1480,23	0.100922	0.1
+6BL7	structure	repeatsdb_random_pdb	rdb_2.2	test	s2_e500	369721	37350	bound_ok	cif	s2	1717	222	2	32424	455	8	426	2680	108	1142	0	0	0	0	5	196	50,0,0,1222,424,21	0.498681	0.5
+6BL7	structure	repeatsdb_random_pdb	rdb_2.2	test	s3_e50	369721	38214	bound_ok	cif	s3	1717	222	2	32424	455	8	426	2680	15	2100	0	0	0	0	3	194	52,0,1167,0,473,25	0.050642	0.05
+6BL7	structure	repeatsdb_random_pdb	rdb_2.2	test	s3_e100	369721	37964	bound_ok	cif	s3	1717	222	2	32424	455	8	426	2680	15	1850	0	0	0	0	3	196	52,0,1171,0,469,25	0.0995	0.1
+6BL7	structure	repeatsdb_random_pdb	rdb_2.2	test	s3_e500	369721	37518	bound_ok	cif	s3	1717	222	2	32424	455	8	426	2680	15	1403	0	0	0	0	3	196	52,0,1171,0,469,25	0.500401	0.5
+3HR2	structure	repeat_curated	collagen	test	gzip9	507861	122723	n/a																					
+3HR2	structure	repeat_curated	collagen	test	bzip2	507861	99141	n/a																					
+3HR2	structure	repeat_curated	collagen	test	xz9e	507861	71248	n/a																					
+3HR2	structure	repeat_curated	collagen	test	zstd19	507861	86597	n/a																					
+3HR2	structure	repeat_curated	collagen	test	brotli	507861	77610	n/a																					
+3HR2	structure	repeat_curated	collagen	test	delta	507861	42577	exact	cif	delta	3134	3134	3	23498	1551	8	3132	8	6	14267	0	0	0	0	0	0	3134,0,0,0,0,0		
+3HR2	structure	repeat_curated	collagen	test	dict	507861	43362	exact	cif	dict	3134	3134	3	23498	1551	8	3132	8	6	15052	0	0	0	0	0	0	25,0,0,0,0,3109		
+3HR2	structure	repeat_curated	collagen	test	s1	507861	42576	exact	cif	s1	3134	3134	3	23498	1551	8	3132	8	6	14266	0	0	0	0	0	0	3134,0,0,0,0,0		
+3HR2	structure	repeat_curated	collagen	test	s2	507861	43362	exact	cif	dict	3134	3134	3	23498	1551	8	3132	8	6	15052	0	0	0	0	0	0	0,0,0,0,0,0		
+3HR2	structure	repeat_curated	collagen	test	s3	507861	43146	exact	cif	s3	3134	3134	3	23498	1551	8	3132	8	52	14790	0	0	0	0	10	2831	17,0,0,0,0,3117		
+3HR2	structure	repeat_curated	collagen	test	dict_e50	507861	35433	bound_ok	cif	dict	3134	3134	3	23498	1551	8	3132	8	6	7123	0	0	0	0	0	0	25,0,0,0,0,3109	0.050261	0.05
+3HR2	structure	repeat_curated	collagen	test	dict_e100	507861	34250	bound_ok	cif	dict	3134	3134	3	23498	1551	8	3132	8	6	5940	0	0	0	0	0	0	25,0,0,0,0,3109	0.100316	0.1
+3HR2	structure	repeat_curated	collagen	test	dict_e500	507861	31672	bound_ok	cif	dict	3134	3134	3	23498	1551	8	3132	8	6	3361	0	0	0	0	0	0	25,0,0,0,0,3109	0.500245	0.5
+3HR2	structure	repeat_curated	collagen	test	s2_e50	507861	35433	bound_ok	cif	dict	3134	3134	3	23498	1551	8	3132	8	6	7123	0	0	0	0	0	0	0,0,0,0,0,0	0.050261	0.05
+3HR2	structure	repeat_curated	collagen	test	s2_e100	507861	34250	bound_ok	cif	dict	3134	3134	3	23498	1551	8	3132	8	6	5940	0	0	0	0	0	0	0,0,0,0,0,0	0.100316	0.1
+3HR2	structure	repeat_curated	collagen	test	s2_e500	507861	31672	bound_ok	cif	dict	3134	3134	3	23498	1551	8	3132	8	6	3361	0	0	0	0	0	0	0,0,0,0,0,0	0.500245	0.5
+3HR2	structure	repeat_curated	collagen	test	s3_e50	507861	35257	bound_ok	cif	s3	3134	3134	3	23498	1551	8	3132	8	42	6911	0	0	0	0	7	1750	25,0,0,0,0,3109	0.050261	0.05
+3HR2	structure	repeat_curated	collagen	test	s3_e100	507861	34107	bound_ok	cif	s3	3134	3134	3	23498	1551	8	3132	8	28	5775	0	0	0	0	4	1184	25,0,0,0,0,3109	0.100316	0.1
+3HR2	structure	repeat_curated	collagen	test	s3_e500	507861	31672	bound_ok	cif	dict	3134	3134	3	23498	1551	8	3132	8	6	3361	0	0	0	0	0	0	0,0,0,0,0,0	0.500245	0.5
+7SGX	structure	pdb_random_oligomer	pdb_random_oligomer_05	test	gzip9	791258	188822	n/a																					
+7SGX	structure	pdb_random_oligomer	pdb_random_oligomer_05	test	bzip2	791258	145002	n/a																					
+7SGX	structure	pdb_random_oligomer	pdb_random_oligomer_05	test	xz9e	791258	114728	n/a																					
+7SGX	structure	pdb_random_oligomer	pdb_random_oligomer_05	test	zstd19	791258	143984	n/a																					
+7SGX	structure	pdb_random_oligomer	pdb_random_oligomer_05	test	brotli	791258	120762	n/a																					
+7SGX	structure	pdb_random_oligomer	pdb_random_oligomer_05	test	delta	791258	64264	exact	cif	delta	6517	909	4	20389	607	8	776	12214	6	30151	0	0	0	0	0	0	6517,0,0,0,0,0		
+7SGX	structure	pdb_random_oligomer	pdb_random_oligomer_05	test	dict	791258	57172	exact	cif	dict	6517	909	4	20389	607	8	776	12214	6	23059	0	0	0	0	0	0	213,0,0,0,6254,50		
+7SGX	structure	pdb_random_oligomer	pdb_random_oligomer_05	test	s1	791258	64223	exact	cif	s1	6517	909	4	20389	607	8	776	12214	6	30110	0	0	0	0	0	0	6516,1,0,0,0,0		
+7SGX	structure	pdb_random_oligomer	pdb_random_oligomer_05	test	s2	791258	57172	exact	cif	dict	6517	909	4	20389	607	8	776	12214	6	23059	0	0	0	0	0	0	0,0,0,0,0,0		
+7SGX	structure	pdb_random_oligomer	pdb_random_oligomer_05	test	s3	791258	55816	exact	cif	s3	6517	909	4	20389	607	8	776	12214	34	21675	0	0	0	0	8	724	201,0,5395,0,871,50		
+7SGX	structure	pdb_random_oligomer	pdb_random_oligomer_05	test	dict_e50	791258	42875	bound_ok	cif	dict	6517	909	4	20389	607	8	776	12214	6	8763	0	0	0	0	0	0	213,0,0,0,6254,50	0.050511	0.05
+7SGX	structure	pdb_random_oligomer	pdb_random_oligomer_05	test	dict_e100	791258	41617	bound_ok	cif	dict	6517	909	4	20389	607	8	776	12214	6	7505	0	0	0	0	0	0	214,0,0,0,6251,52	0.100529	0.1
+7SGX	structure	pdb_random_oligomer	pdb_random_oligomer_05	test	dict_e500	791258	39378	bound_ok	cif	dict	6517	909	4	20389	607	8	776	12214	6	5265	0	0	0	0	0	0	214,0,0,0,6251,52	0.49791	0.5
+7SGX	structure	pdb_random_oligomer	pdb_random_oligomer_05	test	s2_e50	791258	42875	bound_ok	cif	dict	6517	909	4	20389	607	8	776	12214	6	8763	0	0	0	0	0	0	0,0,0,0,0,0	0.050511	0.05
+7SGX	structure	pdb_random_oligomer	pdb_random_oligomer_05	test	s2_e100	791258	41592	bound_ok	cif	s2	6517	909	4	20389	607	8	776	12214	111	7375	0	0	0	0	5	251	214,0,0,1936,4315,52	0.100858	0.1
+7SGX	structure	pdb_random_oligomer	pdb_random_oligomer_05	test	s2_e500	791258	38609	bound_ok	cif	s2	6517	909	4	20389	607	8	776	12214	67	4435	0	0	0	0	3	618	210,0,0,4806,1457,44	0.502001	0.5
+7SGX	structure	pdb_random_oligomer	pdb_random_oligomer_05	test	s3_e50	791258	42017	bound_ok	cif	s3	6517	909	4	20389	607	8	776	12214	20	7891	0	0	0	0	4	777	201,0,5659,0,607,50	0.050397	0.05
+7SGX	structure	pdb_random_oligomer	pdb_random_oligomer_05	test	s3_e100	791258	40848	bound_ok	cif	s3	6517	909	4	20389	607	8	776	12214	20	6722	0	0	0	0	4	777	201,0,5659,0,607,50	0.100877	0.1
+7SGX	structure	pdb_random_oligomer	pdb_random_oligomer_05	test	s3_e500	791258	39232	bound_ok	cif	s3	6517	909	4	20389	607	8	776	12214	22	5103	0	0	0	0	4	777	201,0,5659,0,607,50	0.499624	0.5
+3PGA	structure	pdb_random_oligomer	pdb_random_oligomer_11	test	gzip9	1140193	281816	n/a																					
+3PGA	structure	pdb_random_oligomer	pdb_random_oligomer_11	test	bzip2	1140193	217064	n/a																					
+3PGA	structure	pdb_random_oligomer	pdb_random_oligomer_11	test	xz9e	1140193	152392	n/a																					
+3PGA	structure	pdb_random_oligomer	pdb_random_oligomer_11	test	zstd19	1140193	203352	n/a																					
+3PGA	structure	pdb_random_oligomer	pdb_random_oligomer_11	test	brotli	1140193	175497	n/a																					
+3PGA	structure	pdb_random_oligomer	pdb_random_oligomer_11	test	delta	1140193	91034	exact	cif	delta	10854	1736	4	23855	1176	8	1280	12380	6	52220	0	0	0	0	0	0	10854,0,0,0,0,0		
+3PGA	structure	pdb_random_oligomer	pdb_random_oligomer_11	test	dict	1140193	81373	exact	cif	dict	10854	1736	4	23855	1176	8	1280	12380	6	42559	0	0	0	0	0	0	513,0,0,0,9923,418		
+3PGA	structure	pdb_random_oligomer	pdb_random_oligomer_11	test	s1	1140193	90623	exact	cif	s1	10854	1736	4	23855	1176	8	1280	12380	6	51809	0	0	0	0	0	0	10848,6,0,0,0,0		
+3PGA	structure	pdb_random_oligomer	pdb_random_oligomer_11	test	s2	1140193	80660	exact	cif	s2	10854	1736	4	23855	1176	8	1280	12380	137	41715	0	0	0	0	6	924	287,0,0,7279,2874,414		
+3PGA	structure	pdb_random_oligomer	pdb_random_oligomer_11	test	s3	1140193	78668	exact	cif	s3	10854	1736	4	23855	1176	8	1280	12380	49	39811	0	0	0	0	13	1179	151,0,8774,0,1513,416		
+3PGA	structure	pdb_random_oligomer	pdb_random_oligomer_11	test	dict_e50	1140193	55296	bound_ok	cif	dict	10854	1736	4	23855	1176	8	1280	12380	6	16482	0	0	0	0	0	0	537,0,0,0,9899,418	0.050435	0.05
+3PGA	structure	pdb_random_oligomer	pdb_random_oligomer_11	test	dict_e100	1140193	52632	bound_ok	cif	dict	10854	1736	4	23855	1176	8	1280	12380	6	13819	0	0	0	0	0	0	504,0,0,0,9932,418	0.100341	0.1
+3PGA	structure	pdb_random_oligomer	pdb_random_oligomer_11	test	dict_e500	1140193	48723	bound_ok	cif	dict	10854	1736	4	23855	1176	8	1280	12380	6	9909	0	0	0	0	0	0	585,0,0,0,9849,420	0.499108	0.5
+3PGA	structure	pdb_random_oligomer	pdb_random_oligomer_11	test	s2_e50	1140193	53844	bound_ok	cif	s2	10854	1736	4	23855	1176	8	1280	12380	94	14943	0	0	0	0	4	977	253,0,0,7734,2453,414	0.050316	0.05
+3PGA	structure	pdb_random_oligomer	pdb_random_oligomer_11	test	s2_e100	1140193	50537	bound_ok	cif	s2	10854	1736	4	23855	1176	8	1280	12380	95	11635	0	0	0	0	4	978	253,0,0,7742,2445,414	0.100158	0.1
+3PGA	structure	pdb_random_oligomer	pdb_random_oligomer_11	test	s2_e500	1140193	46136	bound_ok	cif	s2	10854	1736	4	23855	1176	8	1280	12380	72	7256	0	0	0	0	3	986	283,0,0,7732,2425,414	0.49904	0.5
+3PGA	structure	pdb_random_oligomer	pdb_random_oligomer_11	test	s3_e50	1140193	53190	bound_ok	cif	s3	10854	1736	4	23855	1176	8	1280	12380	26	14357	0	0	0	0	5	1312	155,0,9297,0,986,416	0.050416	0.05
+3PGA	structure	pdb_random_oligomer	pdb_random_oligomer_11	test	s3_e100	1140193	51373	bound_ok	cif	s3	10854	1736	4	23855	1176	8	1280	12380	20	12546	0	0	0	0	4	1315	156,0,8858,0,1424,416	0.100137	0.1
+3PGA	structure	pdb_random_oligomer	pdb_random_oligomer_11	test	s3_e500	1140193	48163	bound_ok	cif	s3	10854	1736	4	23855	1176	8	1280	12380	22	9333	0	0	0	0	4	1315	179,0,8858,0,1401,416	0.502321	0.5
+5KMR	structure	pdb_random_oligomer	pdb_random_oligomer_21	test	gzip9	1305781	307176	n/a																					
+5KMR	structure	pdb_random_oligomer	pdb_random_oligomer_21	test	bzip2	1305781	232902	n/a																					
+5KMR	structure	pdb_random_oligomer	pdb_random_oligomer_21	test	xz9e	1305781	179260	n/a																					
+5KMR	structure	pdb_random_oligomer	pdb_random_oligomer_21	test	zstd19	1305781	209040	n/a																					
+5KMR	structure	pdb_random_oligomer	pdb_random_oligomer_21	test	brotli	1305781	191119	n/a																					
+5KMR	structure	pdb_random_oligomer	pdb_random_oligomer_21	test	delta	1305781	94645	exact	cif	delta	11468	1596	4	24419	945	8	1781	14634	6	52743	0	0	0	0	0	0	11468,0,0,0,0,0		
+5KMR	structure	pdb_random_oligomer	pdb_random_oligomer_21	test	dict	1305781	76959	exact	cif	dict	11468	1596	4	24419	945	8	1781	14634	6	35057	0	0	0	0	0	0	770,0,0,0,10671,27		
+5KMR	structure	pdb_random_oligomer	pdb_random_oligomer_21	test	s1	1305781	94618	exact	cif	s1	11468	1596	4	24419	945	8	1781	14634	6	52716	0	0	0	0	0	0	11414,54,0,0,0,0		
+5KMR	structure	pdb_random_oligomer	pdb_random_oligomer_21	test	s2	1305781	76959	exact	cif	dict	11468	1596	4	24419	945	8	1781	14634	6	35057	0	0	0	0	0	0	0,0,0,0,0,0		
+5KMR	structure	pdb_random_oligomer	pdb_random_oligomer_21	test	s3	1305781	70137	exact	cif	s3	11468	1596	4	24419	945	8	1781	14634	62	28179	0	0	0	0	17	1357	346,0,9122,0,1975,25		
+5KMR	structure	pdb_random_oligomer	pdb_random_oligomer_21	test	dict_e50	1305781	55516	bound_ok	cif	dict	11468	1596	4	24419	945	8	1781	14634	6	13615	0	0	0	0	0	0	739,0,0,0,10702,27	0.050635	0.05
+5KMR	structure	pdb_random_oligomer	pdb_random_oligomer_21	test	dict_e100	1305781	53962	bound_ok	cif	dict	11468	1596	4	24419	945	8	1781	14634	6	12061	0	0	0	0	0	0	746,0,0,0,10695,27	0.10046	0.1
+5KMR	structure	pdb_random_oligomer	pdb_random_oligomer_21	test	dict_e500	1305781	50907	bound_ok	cif	dict	11468	1596	4	24419	945	8	1781	14634	6	9005	0	0	0	0	0	0	760,0,0,0,10679,29	0.498978	0.5
+5KMR	structure	pdb_random_oligomer	pdb_random_oligomer_21	test	s2_e50	1305781	55060	bound_ok	cif	s2	11468	1596	4	24419	945	8	1781	14634	384	12781	0	0	0	0	17	887	484,0,0,6247,4710,27	0.050474	0.05
+5KMR	structure	pdb_random_oligomer	pdb_random_oligomer_21	test	s2_e100	1305781	52812	bound_ok	cif	s2	11468	1596	4	24419	945	8	1781	14634	168	10749	0	0	0	0	7	1126	423,0,0,7777,3247,21	0.100763	0.1
+5KMR	structure	pdb_random_oligomer	pdb_random_oligomer_21	test	s2_e500	1305781	48286	bound_ok	cif	s2	11468	1596	4	24419	945	8	1781	14634	99	6291	0	0	0	0	4	1178	401,0,0,8158,2888,21	0.500198	0.5
+5KMR	structure	pdb_random_oligomer	pdb_random_oligomer_21	test	s3_e50	1305781	53866	bound_ok	cif	s3	11468	1596	4	24419	945	8	1781	14634	27	11944	0	0	0	0	5	1560	408,0,9698,0,1337,25	0.050386	0.05
+5KMR	structure	pdb_random_oligomer	pdb_random_oligomer_21	test	s3_e100	1305781	52819	bound_ok	cif	s3	11468	1596	4	24419	945	8	1781	14634	22	10902	0	0	0	0	4	1559	416,0,9686,0,1341,25	0.100512	0.1
+5KMR	structure	pdb_random_oligomer	pdb_random_oligomer_21	test	s3_e500	1305781	50656	bound_ok	cif	s3	11468	1596	4	24419	945	8	1781	14634	23	8737	0	0	0	0	4	1560	383,0,9697,0,1363,25	0.500753	0.5

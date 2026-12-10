@@ -1,0 +1,7 @@
+id	file_bytes	method	direction	cpu_s_median	cpu_s_min	cpu_s_max	peak_rss_bytes	mb_per_s
+kw_repeat_giant	280880510	xz9e	compress	134.320	134.320	134.320	706199552	2.09
+kw_repeat_giant	280880510	xz9e	decompress	2.310	2.310	2.310	69222400	121.59
+kw_repeat_giant	280880510	zstd19	compress	121.070	121.070	121.070	549535744	2.32
+kw_repeat_giant	280880510	zstd19	decompress	0.240	0.240	0.240	139493376	1170.34
+kw_repeat_giant	280880510	seq	compress	291.630	291.630	291.630	941588480	0.96
+kw_repeat_giant	280880510	seq	decompress	323.490	323.490	323.490	1093894144	0.87

@@ -1,0 +1,259 @@
+id	kind	stratum	family	split	method	file_bytes	output_bytes	verified	format	coder_used	n_atoms	n_residues	n_polymer_chains	text_bytes	dict_bytes	exception_bytes	meta_bytes	bfactor_bytes	segment_bytes	coord_bytes	seq_residues	seq_sequences	seq_header_bytes	seq_residue_bytes	nsegments	templated_residues	atoms_by_source	rmsd_angstrom	max_axis_angstrom
+P19837	sequence	giant_repeat_protein	silk	test	gzip9	852	321	n/a																					
+P19837	sequence	giant_repeat_protein	silk	test	bzip2	852	351	n/a																					
+P19837	sequence	giant_repeat_protein	silk	test	xz9e	852	360	n/a																					
+P19837	sequence	giant_repeat_protein	silk	test	zstd19	852	295	n/a																					
+P19837	sequence	giant_repeat_protein	silk	test	brotli	852	282	n/a																					
+P19837	sequence	giant_repeat_protein	silk	test	seq_full	852	260	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	748	1	83	165	0	0	0,0,0,0,0,0		
+P19837	sequence	giant_repeat_protein	silk	test	seq_no_subst	852	264	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	748	1	83	169	0	0	0,0,0,0,0,0		
+P19837	sequence	giant_repeat_protein	silk	test	seq_no_reduced	852	260	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	748	1	83	165	0	0	0,0,0,0,0,0		
+P19837	sequence	giant_repeat_protein	silk	test	seq_no_tolerant	852	260	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	748	1	83	165	0	0	0,0,0,0,0,0		
+P19837	sequence	giant_repeat_protein	silk	test	seq_no_copy	852	267	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	748	1	83	172	0	0	0,0,0,0,0,0		
+P19837	sequence	giant_repeat_protein	silk	test	seq_low_order	852	284	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	748	1	83	189	0	0	0,0,0,0,0,0		
+P19837	sequence	giant_repeat_protein	silk	test	seq_low_local	852	288	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	748	1	83	193	0	0	0,0,0,0,0,0		
+Q5D862	sequence	giant_repeat_protein	filaggrin_like	test	gzip9	2508	1029	n/a																					
+Q5D862	sequence	giant_repeat_protein	filaggrin_like	test	bzip2	2508	1108	n/a																					
+Q5D862	sequence	giant_repeat_protein	filaggrin_like	test	xz9e	2508	996	n/a																					
+Q5D862	sequence	giant_repeat_protein	filaggrin_like	test	zstd19	2508	919	n/a																					
+Q5D862	sequence	giant_repeat_protein	filaggrin_like	test	brotli	2508	861	n/a																					
+Q5D862	sequence	giant_repeat_protein	filaggrin_like	test	seq_full	2508	768	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	2391	1	72	684	0	0	0,0,0,0,0,0		
+Q5D862	sequence	giant_repeat_protein	filaggrin_like	test	seq_no_subst	2508	812	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	2391	1	72	728	0	0	0,0,0,0,0,0		
+Q5D862	sequence	giant_repeat_protein	filaggrin_like	test	seq_no_reduced	2508	767	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	2391	1	72	683	0	0	0,0,0,0,0,0		
+Q5D862	sequence	giant_repeat_protein	filaggrin_like	test	seq_no_tolerant	2508	769	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	2391	1	72	685	0	0	0,0,0,0,0,0		
+Q5D862	sequence	giant_repeat_protein	filaggrin_like	test	seq_no_copy	2508	868	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	2391	1	72	784	0	0	0,0,0,0,0,0		
+Q5D862	sequence	giant_repeat_protein	filaggrin_like	test	seq_low_order	2508	941	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	2391	1	72	857	0	0	0,0,0,0,0,0		
+Q5D862	sequence	giant_repeat_protein	filaggrin_like	test	seq_low_local	2508	947	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	2391	1	72	863	0	0	0,0,0,0,0,0		
+Q86YZ3	sequence	giant_repeat_protein	filaggrin_like	test	gzip9	2971	855	n/a																					
+Q86YZ3	sequence	giant_repeat_protein	filaggrin_like	test	bzip2	2971	946	n/a																					
+Q86YZ3	sequence	giant_repeat_protein	filaggrin_like	test	xz9e	2971	804	n/a																					
+Q86YZ3	sequence	giant_repeat_protein	filaggrin_like	test	zstd19	2971	760	n/a																					
+Q86YZ3	sequence	giant_repeat_protein	filaggrin_like	test	brotli	2971	725	n/a																					
+Q86YZ3	sequence	giant_repeat_protein	filaggrin_like	test	seq_full	2971	580	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	2850	1	67	501	0	0	0,0,0,0,0,0		
+Q86YZ3	sequence	giant_repeat_protein	filaggrin_like	test	seq_no_subst	2971	627	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	2850	1	67	548	0	0	0,0,0,0,0,0		
+Q86YZ3	sequence	giant_repeat_protein	filaggrin_like	test	seq_no_reduced	2971	584	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	2850	1	67	505	0	0	0,0,0,0,0,0		
+Q86YZ3	sequence	giant_repeat_protein	filaggrin_like	test	seq_no_tolerant	2971	579	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	2850	1	67	500	0	0	0,0,0,0,0,0		
+Q86YZ3	sequence	giant_repeat_protein	filaggrin_like	test	seq_no_copy	2971	731	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	2850	1	67	652	0	0	0,0,0,0,0,0		
+Q86YZ3	sequence	giant_repeat_protein	filaggrin_like	test	seq_low_order	2971	843	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	2850	1	67	764	0	0	0,0,0,0,0,0		
+Q86YZ3	sequence	giant_repeat_protein	filaggrin_like	test	seq_low_local	2971	853	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	2850	1	67	774	0	0	0,0,0,0,0,0		
+P02751	sequence	giant_repeat_protein	egf_fibronectin	test	gzip9	2594	1573	n/a																					
+P02751	sequence	giant_repeat_protein	egf_fibronectin	test	bzip2	2594	1579	n/a																					
+P02751	sequence	giant_repeat_protein	egf_fibronectin	test	xz9e	2594	1580	n/a																					
+P02751	sequence	giant_repeat_protein	egf_fibronectin	test	zstd19	2594	1485	n/a																					
+P02751	sequence	giant_repeat_protein	egf_fibronectin	test	brotli	2594	1453	n/a																					
+P02751	sequence	giant_repeat_protein	egf_fibronectin	test	seq_full	2594	1388	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	2477	1	70	1306	0	0	0,0,0,0,0,0		
+P02751	sequence	giant_repeat_protein	egf_fibronectin	test	seq_no_subst	2594	1395	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	2477	1	70	1313	0	0	0,0,0,0,0,0		
+P02751	sequence	giant_repeat_protein	egf_fibronectin	test	seq_no_reduced	2594	1392	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	2477	1	70	1310	0	0	0,0,0,0,0,0		
+P02751	sequence	giant_repeat_protein	egf_fibronectin	test	seq_no_tolerant	2594	1387	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	2477	1	70	1305	0	0	0,0,0,0,0,0		
+P02751	sequence	giant_repeat_protein	egf_fibronectin	test	seq_no_copy	2594	1396	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	2477	1	70	1314	0	0	0,0,0,0,0,0		
+P02751	sequence	giant_repeat_protein	egf_fibronectin	test	seq_low_order	2594	1403	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	2477	1	70	1321	0	0	0,0,0,0,0,0		
+P02751	sequence	giant_repeat_protein	egf_fibronectin	test	seq_low_local	2594	1402	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	2477	1	70	1320	0	0	0,0,0,0,0,0		
+P35555	sequence	giant_repeat_protein	egf_fibronectin	test	gzip9	2995	1758	n/a																					
+P35555	sequence	giant_repeat_protein	egf_fibronectin	test	bzip2	2995	1753	n/a																					
+P35555	sequence	giant_repeat_protein	egf_fibronectin	test	xz9e	2995	1784	n/a																					
+P35555	sequence	giant_repeat_protein	egf_fibronectin	test	zstd19	2995	1660	n/a																					
+P35555	sequence	giant_repeat_protein	egf_fibronectin	test	brotli	2995	1616	n/a																					
+P35555	sequence	giant_repeat_protein	egf_fibronectin	test	seq_full	2995	1488	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	2871	1	69	1407	0	0	0,0,0,0,0,0		
+P35555	sequence	giant_repeat_protein	egf_fibronectin	test	seq_no_subst	2995	1520	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	2871	1	69	1439	0	0	0,0,0,0,0,0		
+P35555	sequence	giant_repeat_protein	egf_fibronectin	test	seq_no_reduced	2995	1510	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	2871	1	69	1429	0	0	0,0,0,0,0,0		
+P35555	sequence	giant_repeat_protein	egf_fibronectin	test	seq_no_tolerant	2995	1486	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	2871	1	69	1405	0	0	0,0,0,0,0,0		
+P35555	sequence	giant_repeat_protein	egf_fibronectin	test	seq_no_copy	2995	1535	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	2871	1	69	1454	0	0	0,0,0,0,0,0		
+P35555	sequence	giant_repeat_protein	egf_fibronectin	test	seq_low_order	2995	1540	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	2871	1	69	1459	0	0	0,0,0,0,0,0		
+P35555	sequence	giant_repeat_protein	egf_fibronectin	test	seq_low_local	2995	1542	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	2871	1	69	1461	0	0	0,0,0,0,0,0		
+P11532	sequence	giant_repeat_protein	spectrin_like	test	gzip9	3820	2318	n/a																					
+P11532	sequence	giant_repeat_protein	spectrin_like	test	bzip2	3820	2265	n/a																					
+P11532	sequence	giant_repeat_protein	spectrin_like	test	xz9e	3820	2228	n/a																					
+P11532	sequence	giant_repeat_protein	spectrin_like	test	zstd19	3820	2123	n/a																					
+P11532	sequence	giant_repeat_protein	spectrin_like	test	brotli	3820	2061	n/a																					
+P11532	sequence	giant_repeat_protein	spectrin_like	test	seq_full	3820	2013	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	3685	1	68	1933	0	0	0,0,0,0,0,0		
+P11532	sequence	giant_repeat_protein	spectrin_like	test	seq_no_subst	3820	2014	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	3685	1	68	1934	0	0	0,0,0,0,0,0		
+P11532	sequence	giant_repeat_protein	spectrin_like	test	seq_no_reduced	3820	2012	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	3685	1	68	1932	0	0	0,0,0,0,0,0		
+P11532	sequence	giant_repeat_protein	spectrin_like	test	seq_no_tolerant	3820	2012	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	3685	1	68	1932	0	0	0,0,0,0,0,0		
+P11532	sequence	giant_repeat_protein	spectrin_like	test	seq_no_copy	3820	2016	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	3685	1	68	1936	0	0	0,0,0,0,0,0		
+P11532	sequence	giant_repeat_protein	spectrin_like	test	seq_low_order	3820	2026	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	3685	1	68	1946	0	0	0,0,0,0,0,0		
+P11532	sequence	giant_repeat_protein	spectrin_like	test	seq_low_local	3820	2021	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	3685	1	68	1941	0	0	0,0,0,0,0,0		
+P20930	sequence	giant_repeat_protein	filaggrin_like	test	gzip9	4202	1377	n/a																					
+P20930	sequence	giant_repeat_protein	filaggrin_like	test	bzip2	4202	1500	n/a																					
+P20930	sequence	giant_repeat_protein	filaggrin_like	test	xz9e	4202	1192	n/a																					
+P20930	sequence	giant_repeat_protein	filaggrin_like	test	zstd19	4202	1125	n/a																					
+P20930	sequence	giant_repeat_protein	filaggrin_like	test	brotli	4202	1067	n/a																					
+P20930	sequence	giant_repeat_protein	filaggrin_like	test	seq_full	4202	902	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	4061	1	68	822	0	0	0,0,0,0,0,0		
+P20930	sequence	giant_repeat_protein	filaggrin_like	test	seq_no_subst	4202	976	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	4061	1	68	896	0	0	0,0,0,0,0,0		
+P20930	sequence	giant_repeat_protein	filaggrin_like	test	seq_no_reduced	4202	902	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	4061	1	68	822	0	0	0,0,0,0,0,0		
+P20930	sequence	giant_repeat_protein	filaggrin_like	test	seq_no_tolerant	4202	903	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	4061	1	68	823	0	0	0,0,0,0,0,0		
+P20930	sequence	giant_repeat_protein	filaggrin_like	test	seq_no_copy	4202	1127	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	4061	1	68	1047	0	0	0,0,0,0,0,0		
+P20930	sequence	giant_repeat_protein	filaggrin_like	test	seq_low_order	4202	1341	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	4061	1	68	1261	0	0	0,0,0,0,0,0		
+P20930	sequence	giant_repeat_protein	filaggrin_like	test	seq_low_local	4202	1361	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	4061	1	68	1281	0	0	0,0,0,0,0,0		
+Q15149	sequence	giant_repeat_protein	plakin	test	gzip9	4835	2735	n/a																					
+Q15149	sequence	giant_repeat_protein	plakin	test	bzip2	4835	2723	n/a																					
+Q15149	sequence	giant_repeat_protein	plakin	test	xz9e	4835	2536	n/a																					
+Q15149	sequence	giant_repeat_protein	plakin	test	zstd19	4835	2470	n/a																					
+Q15149	sequence	giant_repeat_protein	plakin	test	brotli	4835	2371	n/a																					
+Q15149	sequence	giant_repeat_protein	plakin	test	seq_full	4835	2271	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	4684	1	66	2193	0	0	0,0,0,0,0,0		
+Q15149	sequence	giant_repeat_protein	plakin	test	seq_no_subst	4835	2307	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	4684	1	66	2229	0	0	0,0,0,0,0,0		
+Q15149	sequence	giant_repeat_protein	plakin	test	seq_no_reduced	4835	2279	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	4684	1	66	2201	0	0	0,0,0,0,0,0		
+Q15149	sequence	giant_repeat_protein	plakin	test	seq_no_tolerant	4835	2269	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	4684	1	66	2191	0	0	0,0,0,0,0,0		
+Q15149	sequence	giant_repeat_protein	plakin	test	seq_no_copy	4835	2338	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	4684	1	66	2260	0	0	0,0,0,0,0,0		
+Q15149	sequence	giant_repeat_protein	plakin	test	seq_low_order	4835	2374	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	4684	1	66	2296	0	0	0,0,0,0,0,0		
+Q15149	sequence	giant_repeat_protein	plakin	test	seq_low_local	4835	2362	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	4684	1	66	2284	0	0	0,0,0,0,0,0		
+P05790	sequence	giant_repeat_protein	silk	test	gzip9	5434	842	n/a																					
+P05790	sequence	giant_repeat_protein	silk	test	bzip2	5434	843	n/a																					
+P05790	sequence	giant_repeat_protein	silk	test	xz9e	5434	844	n/a																					
+P05790	sequence	giant_repeat_protein	silk	test	zstd19	5434	784	n/a																					
+P05790	sequence	giant_repeat_protein	silk	test	brotli	5434	762	n/a																					
+P05790	sequence	giant_repeat_protein	silk	test	seq_full	5434	554	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	5263	1	75	467	0	0	0,0,0,0,0,0		
+P05790	sequence	giant_repeat_protein	silk	test	seq_no_subst	5434	560	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	5263	1	75	473	0	0	0,0,0,0,0,0		
+P05790	sequence	giant_repeat_protein	silk	test	seq_no_reduced	5434	559	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	5263	1	75	472	0	0	0,0,0,0,0,0		
+P05790	sequence	giant_repeat_protein	silk	test	seq_no_tolerant	5434	553	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	5263	1	75	466	0	0	0,0,0,0,0,0		
+P05790	sequence	giant_repeat_protein	silk	test	seq_no_copy	5434	645	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	5263	1	75	558	0	0	0,0,0,0,0,0		
+P05790	sequence	giant_repeat_protein	silk	test	seq_low_order	5434	754	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	5263	1	75	667	0	0	0,0,0,0,0,0		
+P05790	sequence	giant_repeat_protein	silk	test	seq_low_local	5434	757	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	5263	1	75	670	0	0	0,0,0,0,0,0		
+O75445	sequence	giant_repeat_protein	usherin	test	gzip9	5363	3224	n/a																					
+O75445	sequence	giant_repeat_protein	usherin	test	bzip2	5363	3117	n/a																					
+O75445	sequence	giant_repeat_protein	usherin	test	xz9e	5363	3116	n/a																					
+O75445	sequence	giant_repeat_protein	usherin	test	zstd19	5363	2994	n/a																					
+O75445	sequence	giant_repeat_protein	usherin	test	brotli	5363	2940	n/a																					
+O75445	sequence	giant_repeat_protein	usherin	test	seq_full	5363	2822	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	5202	1	68	2742	0	0	0,0,0,0,0,0		
+O75445	sequence	giant_repeat_protein	usherin	test	seq_no_subst	5363	2834	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	5202	1	68	2754	0	0	0,0,0,0,0,0		
+O75445	sequence	giant_repeat_protein	usherin	test	seq_no_reduced	5363	2830	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	5202	1	68	2750	0	0	0,0,0,0,0,0		
+O75445	sequence	giant_repeat_protein	usherin	test	seq_no_tolerant	5363	2821	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	5202	1	68	2741	0	0	0,0,0,0,0,0		
+O75445	sequence	giant_repeat_protein	usherin	test	seq_no_copy	5363	2839	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	5202	1	68	2759	0	0	0,0,0,0,0,0		
+O75445	sequence	giant_repeat_protein	usherin	test	seq_low_order	5363	2850	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	5202	1	68	2770	0	0	0,0,0,0,0,0		
+O75445	sequence	giant_repeat_protein	usherin	test	seq_low_local	5363	2844	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	5202	1	68	2764	0	0	0,0,0,0,0,0		
+Q9HC84	sequence	giant_repeat_protein	mucin	test	gzip9	5934	2534	n/a																					
+Q9HC84	sequence	giant_repeat_protein	mucin	test	bzip2	5934	2748	n/a																					
+Q9HC84	sequence	giant_repeat_protein	mucin	test	xz9e	5934	2328	n/a																					
+Q9HC84	sequence	giant_repeat_protein	mucin	test	zstd19	5934	2272	n/a																					
+Q9HC84	sequence	giant_repeat_protein	mucin	test	brotli	5934	2163	n/a																					
+Q9HC84	sequence	giant_repeat_protein	mucin	test	seq_full	5934	2031	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	5762	1	69	1950	0	0	0,0,0,0,0,0		
+Q9HC84	sequence	giant_repeat_protein	mucin	test	seq_no_subst	5934	2090	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	5762	1	69	2009	0	0	0,0,0,0,0,0		
+Q9HC84	sequence	giant_repeat_protein	mucin	test	seq_no_reduced	5934	2033	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	5762	1	69	1952	0	0	0,0,0,0,0,0		
+Q9HC84	sequence	giant_repeat_protein	mucin	test	seq_no_tolerant	5934	2030	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	5762	1	69	1949	0	0	0,0,0,0,0,0		
+Q9HC84	sequence	giant_repeat_protein	mucin	test	seq_no_copy	5934	2265	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	5762	1	69	2184	0	0	0,0,0,0,0,0		
+Q9HC84	sequence	giant_repeat_protein	mucin	test	seq_low_order	5934	2492	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	5762	1	69	2411	0	0	0,0,0,0,0,0		
+Q9HC84	sequence	giant_repeat_protein	mucin	test	seq_low_local	5934	2497	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	5762	1	69	2416	0	0	0,0,0,0,0,0		
+Q09666	sequence	giant_repeat_protein	ahnak	test	gzip9	6106	2204	n/a																					
+Q09666	sequence	giant_repeat_protein	ahnak	test	bzip2	6106	2204	n/a																					
+Q09666	sequence	giant_repeat_protein	ahnak	test	xz9e	6106	2028	n/a																					
+Q09666	sequence	giant_repeat_protein	ahnak	test	zstd19	6106	2005	n/a																					
+Q09666	sequence	giant_repeat_protein	ahnak	test	brotli	6106	1893	n/a																					
+Q09666	sequence	giant_repeat_protein	ahnak	test	seq_full	6106	1509	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	5890	1	100	1397	0	0	0,0,0,0,0,0		
+Q09666	sequence	giant_repeat_protein	ahnak	test	seq_no_subst	6106	1593	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	5890	1	100	1481	0	0	0,0,0,0,0,0		
+Q09666	sequence	giant_repeat_protein	ahnak	test	seq_no_reduced	6106	1518	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	5890	1	100	1406	0	0	0,0,0,0,0,0		
+Q09666	sequence	giant_repeat_protein	ahnak	test	seq_no_tolerant	6106	1506	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	5890	1	100	1394	0	0	0,0,0,0,0,0		
+Q09666	sequence	giant_repeat_protein	ahnak	test	seq_no_copy	6106	1743	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	5890	1	100	1631	0	0	0,0,0,0,0,0		
+Q09666	sequence	giant_repeat_protein	ahnak	test	seq_low_order	6106	1918	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	5890	1	100	1806	0	0	0,0,0,0,0,0		
+Q09666	sequence	giant_repeat_protein	ahnak	test	seq_low_local	6106	1924	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	5890	1	100	1812	0	0	0,0,0,0,0,0		
+Q7Z5P9	sequence	giant_repeat_protein	mucin	test	gzip9	8599	3720	n/a																					
+Q7Z5P9	sequence	giant_repeat_protein	mucin	test	bzip2	8599	3822	n/a																					
+Q7Z5P9	sequence	giant_repeat_protein	mucin	test	xz9e	8599	3380	n/a																					
+Q7Z5P9	sequence	giant_repeat_protein	mucin	test	zstd19	8599	3362	n/a																					
+Q7Z5P9	sequence	giant_repeat_protein	mucin	test	brotli	8599	3211	n/a																					
+Q7Z5P9	sequence	giant_repeat_protein	mucin	test	seq_full	8599	2833	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	8384	1	68	2753	0	0	0,0,0,0,0,0		
+Q7Z5P9	sequence	giant_repeat_protein	mucin	test	seq_no_subst	8599	2952	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	8384	1	68	2872	0	0	0,0,0,0,0,0		
+Q7Z5P9	sequence	giant_repeat_protein	mucin	test	seq_no_reduced	8599	2835	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	8384	1	68	2755	0	0	0,0,0,0,0,0		
+Q7Z5P9	sequence	giant_repeat_protein	mucin	test	seq_no_tolerant	8599	2832	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	8384	1	68	2752	0	0	0,0,0,0,0,0		
+Q7Z5P9	sequence	giant_repeat_protein	mucin	test	seq_no_copy	8599	3086	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	8384	1	68	3006	0	0	0,0,0,0,0,0		
+Q7Z5P9	sequence	giant_repeat_protein	mucin	test	seq_low_order	8599	3235	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	8384	1	68	3155	0	0	0,0,0,0,0,0		
+Q7Z5P9	sequence	giant_repeat_protein	mucin	test	seq_low_local	8599	3221	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	8384	1	68	3141	0	0	0,0,0,0,0,0		
+Q8NF91	sequence	giant_repeat_protein	spectrin_like	test	gzip9	9020	5360	n/a																					
+Q8NF91	sequence	giant_repeat_protein	spectrin_like	test	bzip2	9020	5085	n/a																					
+Q8NF91	sequence	giant_repeat_protein	spectrin_like	test	xz9e	9020	4956	n/a																					
+Q8NF91	sequence	giant_repeat_protein	spectrin_like	test	zstd19	9020	4816	n/a																					
+Q8NF91	sequence	giant_repeat_protein	spectrin_like	test	brotli	9020	4722	n/a																					
+Q8NF91	sequence	giant_repeat_protein	spectrin_like	test	seq_full	9020	4576	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	8797	1	69	4495	0	0	0,0,0,0,0,0		
+Q8NF91	sequence	giant_repeat_protein	spectrin_like	test	seq_no_subst	9020	4580	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	8797	1	69	4499	0	0	0,0,0,0,0,0		
+Q8NF91	sequence	giant_repeat_protein	spectrin_like	test	seq_no_reduced	9020	4576	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	8797	1	69	4495	0	0	0,0,0,0,0,0		
+Q8NF91	sequence	giant_repeat_protein	spectrin_like	test	seq_no_tolerant	9020	4576	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	8797	1	69	4495	0	0	0,0,0,0,0,0		
+Q8NF91	sequence	giant_repeat_protein	spectrin_like	test	seq_no_copy	9020	4582	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	8797	1	69	4501	0	0	0,0,0,0,0,0		
+Q8NF91	sequence	giant_repeat_protein	spectrin_like	test	seq_low_order	9020	4599	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	8797	1	69	4518	0	0	0,0,0,0,0,0		
+Q8NF91	sequence	giant_repeat_protein	spectrin_like	test	seq_low_local	9020	4587	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	8797	1	69	4506	0	0	0,0,0,0,0,0		
+P20929	sequence	giant_repeat_protein	nebulin	test	gzip9	8739	3741	n/a																					
+P20929	sequence	giant_repeat_protein	nebulin	test	bzip2	8739	4010	n/a																					
+P20929	sequence	giant_repeat_protein	nebulin	test	xz9e	8739	3252	n/a																					
+P20929	sequence	giant_repeat_protein	nebulin	test	zstd19	8739	3254	n/a																					
+P20929	sequence	giant_repeat_protein	nebulin	test	brotli	8739	3113	n/a																					
+P20929	sequence	giant_repeat_protein	nebulin	test	seq_full	8739	2757	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	8525	1	66	2679	0	0	0,0,0,0,0,0		
+P20929	sequence	giant_repeat_protein	nebulin	test	seq_no_subst	8739	2986	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	8525	1	66	2908	0	0	0,0,0,0,0,0		
+P20929	sequence	giant_repeat_protein	nebulin	test	seq_no_reduced	8739	2775	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	8525	1	66	2697	0	0	0,0,0,0,0,0		
+P20929	sequence	giant_repeat_protein	nebulin	test	seq_no_tolerant	8739	2757	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	8525	1	66	2679	0	0	0,0,0,0,0,0		
+P20929	sequence	giant_repeat_protein	nebulin	test	seq_no_copy	8739	3319	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	8525	1	66	3241	0	0	0,0,0,0,0,0		
+P20929	sequence	giant_repeat_protein	nebulin	test	seq_low_order	8739	3578	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	8525	1	66	3500	0	0	0,0,0,0,0,0		
+P20929	sequence	giant_repeat_protein	nebulin	test	seq_low_local	8739	3607	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	8525	1	66	3529	0	0	0,0,0,0,0,0		
+Q8WXI7	sequence	giant_repeat_protein	mucin	test	gzip9	14824	7410	n/a																					
+Q8WXI7	sequence	giant_repeat_protein	mucin	test	bzip2	14824	7364	n/a																					
+Q8WXI7	sequence	giant_repeat_protein	mucin	test	xz9e	14824	6444	n/a																					
+Q8WXI7	sequence	giant_repeat_protein	mucin	test	zstd19	14824	6404	n/a																					
+Q8WXI7	sequence	giant_repeat_protein	mucin	test	brotli	14824	6201	n/a																					
+Q8WXI7	sequence	giant_repeat_protein	mucin	test	seq_full	14824	5476	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	14507	1	69	5395	0	0	0,0,0,0,0,0		
+Q8WXI7	sequence	giant_repeat_protein	mucin	test	seq_no_subst	14824	5801	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	14507	1	69	5720	0	0	0,0,0,0,0,0		
+Q8WXI7	sequence	giant_repeat_protein	mucin	test	seq_no_reduced	14824	5493	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	14507	1	69	5412	0	0	0,0,0,0,0,0		
+Q8WXI7	sequence	giant_repeat_protein	mucin	test	seq_no_tolerant	14824	5472	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	14507	1	69	5391	0	0	0,0,0,0,0,0		
+Q8WXI7	sequence	giant_repeat_protein	mucin	test	seq_no_copy	14824	6288	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	14507	1	69	6207	0	0	0,0,0,0,0,0		
+Q8WXI7	sequence	giant_repeat_protein	mucin	test	seq_low_order	14824	6525	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	14507	1	69	6444	0	0	0,0,0,0,0,0		
+Q8WXI7	sequence	giant_repeat_protein	mucin	test	seq_low_local	14824	6530	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	14507	1	69	6449	0	0	0,0,0,0,0,0		
+yeast_s288c	sequence	collection	coll_control_test	test	gzip9	3855345	1946139	n/a																					
+yeast_s288c	sequence	collection	coll_control_test	test	bzip2	3855345	1721901	n/a																					
+yeast_s288c	sequence	collection	coll_control_test	test	xz9e	3855345	1659616	n/a																					
+yeast_s288c	sequence	collection	coll_control_test	test	zstd19	3855345	1628893	n/a																					
+yeast_s288c	sequence	collection	coll_control_test	test	brotli	3855345	1570546	n/a																					
+yeast_s288c	sequence	collection	coll_control_test	test	seq_full	3855345	1450635	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	2938058	6067	68360	1382263	0	0	0,0,0,0,0,0		
+yeast_s288c	sequence	collection	coll_control_test	test	seq_no_subst	3855345	1456421	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	2938058	6067	68360	1388049	0	0	0,0,0,0,0,0		
+yeast_s288c	sequence	collection	coll_control_test	test	seq_no_reduced	3855345	1452319	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	2938058	6067	68360	1383947	0	0	0,0,0,0,0,0		
+yeast_s288c	sequence	collection	coll_control_test	test	seq_no_tolerant	3855345	1450428	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	2938058	6067	68360	1382056	0	0	0,0,0,0,0,0		
+yeast_s288c	sequence	collection	coll_control_test	test	seq_no_copy	3855345	1532243	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	2938058	6067	68360	1463871	0	0	0,0,0,0,0,0		
+yeast_s288c	sequence	collection	coll_control_test	test	seq_low_order	3855345	1580939	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	2938058	6067	68360	1512567	0	0	0,0,0,0,0,0		
+yeast_s288c	sequence	collection	coll_control_test	test	seq_low_local	3855345	1575618	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	2938058	6067	68360	1507246	0	0	0,0,0,0,0,0		
+pfalciparum_3d7	sequence	collection	coll_lowcomplexity	test	gzip9	4772983	2444427	n/a																					
+pfalciparum_3d7	sequence	collection	coll_lowcomplexity	test	bzip2	4772983	2250377	n/a																					
+pfalciparum_3d7	sequence	collection	coll_lowcomplexity	test	xz9e	4772983	2182204	n/a																					
+pfalciparum_3d7	sequence	collection	coll_lowcomplexity	test	zstd19	4772983	2100700	n/a																					
+pfalciparum_3d7	sequence	collection	coll_lowcomplexity	test	brotli	4772983	2039934	n/a																					
+pfalciparum_3d7	sequence	collection	coll_lowcomplexity	test	seq_full	4772983	1888651	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	4021655	5172	43011	1845628	0	0	0,0,0,0,0,0		
+pfalciparum_3d7	sequence	collection	coll_lowcomplexity	test	seq_no_subst	4772983	1895642	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	4021655	5172	43011	1852619	0	0	0,0,0,0,0,0		
+pfalciparum_3d7	sequence	collection	coll_lowcomplexity	test	seq_no_reduced	4772983	1889942	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	4021655	5172	43011	1846919	0	0	0,0,0,0,0,0		
+pfalciparum_3d7	sequence	collection	coll_lowcomplexity	test	seq_no_tolerant	4772983	1888312	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	4021655	5172	43011	1845289	0	0	0,0,0,0,0,0		
+pfalciparum_3d7	sequence	collection	coll_lowcomplexity	test	seq_no_copy	4772983	1962484	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	4021655	5172	43011	1919461	0	0	0,0,0,0,0,0		
+pfalciparum_3d7	sequence	collection	coll_lowcomplexity	test	seq_low_order	4772983	2003665	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	4021655	5172	43011	1960642	0	0	0,0,0,0,0,0		
+pfalciparum_3d7	sequence	collection	coll_lowcomplexity	test	seq_low_local	4772983	1987455	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	4021655	5172	43011	1944432	0	0	0,0,0,0,0,0		
+human_reviewed	sequence	collection	coll_human	test	gzip9	13665976	7502256	n/a																					
+human_reviewed	sequence	collection	coll_human	test	bzip2	13665976	6741805	n/a																					
+human_reviewed	sequence	collection	coll_human	test	xz9e	13665976	6207472	n/a																					
+human_reviewed	sequence	collection	coll_human	test	zstd19	13665976	6128602	n/a																					
+human_reviewed	sequence	collection	coll_human	test	brotli	13665976	5825524	n/a																					
+human_reviewed	sequence	collection	coll_human	test	seq_full	13665976	5283298	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	11414110	20414	235955	5047331	0	0	0,0,0,0,0,0		
+human_reviewed	sequence	collection	coll_human	test	seq_no_subst	13665976	5338447	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	11414110	20414	235955	5102480	0	0	0,0,0,0,0,0		
+human_reviewed	sequence	collection	coll_human	test	seq_no_reduced	13665976	5300061	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	11414110	20414	235955	5064094	0	0	0,0,0,0,0,0		
+human_reviewed	sequence	collection	coll_human	test	seq_no_tolerant	13665976	5282339	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	11414110	20414	235955	5046372	0	0	0,0,0,0,0,0		
+human_reviewed	sequence	collection	coll_human	test	seq_no_copy	13665976	5987534	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	11414110	20414	235955	5751567	0	0	0,0,0,0,0,0		
+human_reviewed	sequence	collection	coll_human	test	seq_low_order	13665976	6107244	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	11414110	20414	235955	5871277	0	0	0,0,0,0,0,0		
+human_reviewed	sequence	collection	coll_human	test	seq_low_local	13665976	6066948	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	11414110	20414	235955	5830981	0	0	0,0,0,0,0,0		
+ttn_orthologs	sequence	collection	coll_titin_orthologs	test	gzip9	18982462	9439824	n/a																					
+ttn_orthologs	sequence	collection	coll_titin_orthologs	test	bzip2	18982462	2442457	n/a																					
+ttn_orthologs	sequence	collection	coll_titin_orthologs	test	xz9e	18982462	417652	n/a																					
+ttn_orthologs	sequence	collection	coll_titin_orthologs	test	zstd19	18982462	514362	n/a																					
+ttn_orthologs	sequence	collection	coll_titin_orthologs	test	brotli	18982462	482386	n/a																					
+ttn_orthologs	sequence	collection	coll_titin_orthologs	test	seq_full	18982462	231400	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	18624346	561	4409	226979	0	0	0,0,0,0,0,0		
+ttn_orthologs	sequence	collection	coll_titin_orthologs	test	seq_no_subst	18982462	241600	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	18624346	561	4409	237179	0	0	0,0,0,0,0,0		
+ttn_orthologs	sequence	collection	coll_titin_orthologs	test	seq_no_reduced	18982462	231611	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	18624346	561	4409	227190	0	0	0,0,0,0,0,0		
+ttn_orthologs	sequence	collection	coll_titin_orthologs	test	seq_no_tolerant	18982462	231209	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	18624346	561	4409	226788	0	0	0,0,0,0,0,0		
+ttn_orthologs	sequence	collection	coll_titin_orthologs	test	seq_no_copy	18982462	1463932	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	18624346	561	4409	1459511	0	0	0,0,0,0,0,0		
+ttn_orthologs	sequence	collection	coll_titin_orthologs	test	seq_low_order	18982462	6301892	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	18624346	561	4409	6297471	0	0	0,0,0,0,0,0		
+ttn_orthologs	sequence	collection	coll_titin_orthologs	test	seq_low_local	18982462	6257555	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	18624346	561	4409	6253134	0	0	0,0,0,0,0,0		
+kw_repeat_reviewed	sequence	collection	coll_repeat_reviewed	test	gzip9	33238660	17505224	n/a																					
+kw_repeat_reviewed	sequence	collection	coll_repeat_reviewed	test	bzip2	33238660	15762985	n/a																					
+kw_repeat_reviewed	sequence	collection	coll_repeat_reviewed	test	xz9e	33238660	9940688	n/a																					
+kw_repeat_reviewed	sequence	collection	coll_repeat_reviewed	test	zstd19	33238660	10130363	n/a																					
+kw_repeat_reviewed	sequence	collection	coll_repeat_reviewed	test	brotli	33238660	9564318	n/a																					
+kw_repeat_reviewed	sequence	collection	coll_repeat_reviewed	test	seq_full	33238660	8175155	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	28099822	39587	527871	7647272	0	0	0,0,0,0,0,0		
+kw_repeat_reviewed	sequence	collection	coll_repeat_reviewed	test	seq_no_subst	33238660	8351730	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	28099822	39587	527871	7823847	0	0	0,0,0,0,0,0		
+kw_repeat_reviewed	sequence	collection	coll_repeat_reviewed	test	seq_no_reduced	33238660	8232112	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	28099822	39587	527871	7704229	0	0	0,0,0,0,0,0		
+kw_repeat_reviewed	sequence	collection	coll_repeat_reviewed	test	seq_no_tolerant	33238660	8173367	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	28099822	39587	527871	7645484	0	0	0,0,0,0,0,0		
+kw_repeat_reviewed	sequence	collection	coll_repeat_reviewed	test	seq_no_copy	33238660	13437298	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	28099822	39587	527871	12909415	0	0	0,0,0,0,0,0		
+kw_repeat_reviewed	sequence	collection	coll_repeat_reviewed	test	seq_low_order	33238660	14856868	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	28099822	39587	527871	14328985	0	0	0,0,0,0,0,0		
+kw_repeat_reviewed	sequence	collection	coll_repeat_reviewed	test	seq_low_local	33238660	14747428	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	28099822	39587	527871	14219545	0	0	0,0,0,0,0,0		
+kw_repeat_giant	sequence	collection	coll_repeat_giant	test	gzip9	280880510	88469644	n/a																					
+kw_repeat_giant	sequence	collection	coll_repeat_giant	test	bzip2	280880510	79449853	n/a																					
+kw_repeat_giant	sequence	collection	coll_repeat_giant	test	xz9e	280880510	32618340	n/a																					
+kw_repeat_giant	sequence	collection	coll_repeat_giant	test	zstd19	280880510	35850985	n/a																					
+kw_repeat_giant	sequence	collection	coll_repeat_giant	test	seq_full	280880510	22240456	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	272446548	33554	328891	21911553	0	0	0,0,0,0,0,0		
+kw_repeat_giant	sequence	collection	coll_repeat_giant	test	seq_no_copy	280880510	78519178	exact	fasta	delta	0	0	0	0	0	0	0	0	0	0	272446548	33554	328891	78190275	0	0	0,0,0,0,0,0		

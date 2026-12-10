@@ -1,0 +1,391 @@
+id	kind	stratum	family	split	method	file_bytes	output_bytes	verified	format	n_atoms	n_residues	n_polymer_chains	text_bytes	dict_bytes	exception_bytes	meta_bytes	bfactor_bytes	segment_bytes	coord_bytes	seq_residues	seq_sequences	seq_header_bytes	seq_residue_bytes	nsegments	templated_residues	atoms_by_source	rmsd_angstrom	max_axis_angstrom
+1YJP	structure	repeat_curated	amyloid_fibril	dev	gzip9	31161	8187	n/a																				
+1YJP	structure	repeat_curated	amyloid_fibril	dev	bzip2	31161	7754	n/a																				
+1YJP	structure	repeat_curated	amyloid_fibril	dev	xz9e	31161	6972	n/a																				
+1YJP	structure	repeat_curated	amyloid_fibril	dev	zstd19	31161	7567	n/a																				
+1YJP	structure	repeat_curated	amyloid_fibril	dev	brotli	31161	6593	n/a																				
+1YJP	structure	repeat_curated	amyloid_fibril	dev	delta	31161	6320	exact	cif	66	14	0	5540	119	8	82	104	6	358	0	0	0	0	0	0	66,0,0,0,0,0		
+1YJP	structure	repeat_curated	amyloid_fibril	dev	dict	31161	6311	exact	cif	66	14	0	5540	119	8	82	104	6	349	0	0	0	0	0	0	36,0,0,0,25,5		
+1YJP	structure	repeat_curated	amyloid_fibril	dev	s1	31161	6320	exact	cif	66	14	0	5540	119	8	82	104	6	358	0	0	0	0	0	0	66,0,0,0,0,0		
+1YJP	structure	repeat_curated	amyloid_fibril	dev	s2	31161	6311	exact	cif	66	14	0	5540	119	8	82	104	6	349	0	0	0	0	0	0	36,0,0,0,25,5		
+1YJP	structure	repeat_curated	amyloid_fibril	dev	s3	31161	6311	exact	cif	66	14	0	5540	119	8	82	104	6	349	0	0	0	0	0	0	36,0,0,0,25,5		
+1CRN	structure	control	control_dev	dev	gzip9	69506	17580	n/a																				
+1CRN	structure	control	control_dev	dev	bzip2	69506	14974	n/a																				
+1CRN	structure	control	control_dev	dev	xz9e	69506	12196	n/a																				
+1CRN	structure	control	control_dev	dev	zstd19	69506	14282	n/a																				
+1CRN	structure	control	control_dev	dev	brotli	69506	12420	n/a																				
+1CRN	structure	control	control_dev	dev	delta	69506	9796	exact	cif	327	46	1	7193	216	8	270	417	6	1580	0	0	0	0	0	0	327,0,0,0,0,0		
+1CRN	structure	control	control_dev	dev	dict	69506	9626	exact	cif	327	46	1	7193	216	8	270	417	6	1410	0	0	0	0	0	0	119,0,0,0,206,2		
+1CRN	structure	control	control_dev	dev	s1	69506	9796	exact	cif	327	46	1	7193	216	8	270	417	6	1580	0	0	0	0	0	0	327,0,0,0,0,0		
+1CRN	structure	control	control_dev	dev	s2	69506	9611	exact	cif	327	46	1	7193	216	8	270	417	27	1374	0	0	0	0	1	6	91,0,0,33,201,2		
+1CRN	structure	control	control_dev	dev	s3	69506	9578	exact	cif	327	46	1	7193	216	8	270	417	12	1356	0	0	0	0	2	16	81,0,84,0,160,2		
+1UBQ	structure	control	control_dev	dev	gzip9	103220	26915	n/a																				
+1UBQ	structure	control	control_dev	dev	bzip2	103220	22317	n/a																				
+1UBQ	structure	control	control_dev	dev	xz9e	103220	17880	n/a																				
+1UBQ	structure	control	control_dev	dev	zstd19	103220	21276	n/a																				
+1UBQ	structure	control	control_dev	dev	brotli	103220	18167	n/a																				
+1UBQ	structure	control	control_dev	dev	delta	103220	13066	exact	cif	660	134	1	8005	406	8	388	911	6	3235	0	0	0	0	0	0	660,0,0,0,0,0		
+1UBQ	structure	control	control_dev	dev	dict	103220	12749	exact	cif	660	134	1	8005	406	8	388	911	6	2918	0	0	0	0	0	0	150,0,0,0,454,56		
+1UBQ	structure	control	control_dev	dev	s1	103220	13063	exact	cif	660	134	1	8005	406	8	388	911	6	3232	0	0	0	0	0	0	660,0,0,0,0,0		
+1UBQ	structure	control	control_dev	dev	s2	103220	12748	exact	cif	660	134	1	8005	406	8	388	911	27	2896	0	0	0	0	1	7	140,0,0,42,422,56		
+1UBQ	structure	control	control_dev	dev	s3	103220	12719	exact	cif	660	134	1	8005	406	8	388	911	15	2879	0	0	0	0	3	21	139,0,113,0,352,56		
+5PTI	structure	control	control_dev	dev	gzip9	151599	37795	n/a																				
+5PTI	structure	control	control_dev	dev	bzip2	151599	31019	n/a																				
+5PTI	structure	control	control_dev	dev	xz9e	151599	25172	n/a																				
+5PTI	structure	control	control_dev	dev	zstd19	151599	30096	n/a																				
+5PTI	structure	control	control_dev	dev	brotli	151599	25747	n/a																				
+5PTI	structure	control	control_dev	dev	delta	151599	17226	exact	cif	1104	123	1	9052	501	8	730	1430	6	5393	0	0	0	0	0	0	1104,0,0,0,0,0		
+5PTI	structure	control	control_dev	dev	dict	151599	16674	exact	cif	1104	123	1	9052	501	8	730	1430	6	4841	0	0	0	0	0	0	321,0,0,0,724,59		
+5PTI	structure	control	control_dev	dev	s1	151599	17218	exact	cif	1104	123	1	9052	501	8	730	1430	6	5385	0	0	0	0	0	0	1103,1,0,0,0,0		
+5PTI	structure	control	control_dev	dev	s2	151599	16674	exact	cif	1104	123	1	9052	501	8	730	1430	6	4841	0	0	0	0	0	0	321,0,0,0,724,59		
+5PTI	structure	control	control_dev	dev	s3	151599	16674	exact	cif	1104	123	1	9052	501	8	730	1430	6	4841	0	0	0	0	0	0	321,0,0,0,724,59		
+1N0R	structure	repeat_curated	consensus_design	dev	gzip9	144437	36039	n/a																				
+1N0R	structure	repeat_curated	consensus_design	dev	bzip2	144437	30001	n/a																				
+1N0R	structure	repeat_curated	consensus_design	dev	xz9e	144437	23508	n/a																				
+1N0R	structure	repeat_curated	consensus_design	dev	zstd19	144437	28638	n/a																				
+1N0R	structure	repeat_curated	consensus_design	dev	brotli	144437	24118	n/a																				
+1N0R	structure	repeat_curated	consensus_design	dev	delta	144437	16257	exact	cif	1034	214	1	9050	469	8	294	1328	6	4995	0	0	0	0	0	0	1034,0,0,0,0,0		
+1N0R	structure	repeat_curated	consensus_design	dev	dict	144437	15257	exact	cif	1034	214	1	9050	469	8	294	1328	6	3995	0	0	0	0	0	0	110,0,0,0,838,86		
+1N0R	structure	repeat_curated	consensus_design	dev	s1	144437	15973	exact	cif	1034	214	1	9050	469	8	294	1328	6	4711	0	0	0	0	0	0	473,561,0,0,0,0		
+1N0R	structure	repeat_curated	consensus_design	dev	s2	144437	15677	exact	cif	1034	214	1	9050	469	8	294	1328	106	4315	0	0	0	0	5	96	94,0,0,711,143,86		
+1N0R	structure	repeat_curated	consensus_design	dev	s3	144437	15106	exact	cif	1034	214	1	9050	469	8	294	1328	12	3838	0	0	0	0	2	108	70,0,782,0,96,86		
+6QJH	structure	repeat_curated	amyloid_fibril	dev	gzip9	165180	42795	n/a																				
+6QJH	structure	repeat_curated	amyloid_fibril	dev	bzip2	165180	33040	n/a																				
+6QJH	structure	repeat_curated	amyloid_fibril	dev	xz9e	165180	24568	n/a																				
+6QJH	structure	repeat_curated	amyloid_fibril	dev	zstd19	165180	31799	n/a																				
+6QJH	structure	repeat_curated	amyloid_fibril	dev	brotli	165180	25932	n/a																				
+6QJH	structure	repeat_curated	amyloid_fibril	dev	delta	165180	16520	exact	cif	1302	177	3	9293	299	8	319	615	6	5874	0	0	0	0	0	0	1302,0,0,0,0,0		
+6QJH	structure	repeat_curated	amyloid_fibril	dev	dict	165180	14151	exact	cif	1302	177	3	9293	299	8	319	615	6	3505	0	0	0	0	0	0	112,0,0,0,1184,6		
+6QJH	structure	repeat_curated	amyloid_fibril	dev	s1	165180	14843	exact	cif	1302	177	3	9293	299	8	319	615	6	4197	0	0	0	0	0	0	587,715,0,0,0,0		
+6QJH	structure	repeat_curated	amyloid_fibril	dev	s2	165180	12622	exact	cif	1302	177	3	9293	299	8	319	615	41	1941	0	0	0	0	2	118	110,0,0,868,322,2		
+6QJH	structure	repeat_curated	amyloid_fibril	dev	s3	165180	13004	exact	cif	1302	177	3	9293	299	8	319	615	19	2345	0	0	0	0	5	135	91,0,955,0,250,6		
+2QYJ	structure	repeat_curated	consensus_design	dev	gzip9	172351	45172	n/a																				
+2QYJ	structure	repeat_curated	consensus_design	dev	bzip2	172351	36775	n/a																				
+2QYJ	structure	repeat_curated	consensus_design	dev	xz9e	172351	28744	n/a																				
+2QYJ	structure	repeat_curated	consensus_design	dev	zstd19	172351	33778	n/a																				
+2QYJ	structure	repeat_curated	consensus_design	dev	brotli	172351	29530	n/a																				
+2QYJ	structure	repeat_curated	consensus_design	dev	delta	172351	18996	exact	cif	1309	269	1	9909	572	8	492	1591	6	6310	0	0	0	0	0	0	1309,0,0,0,0,0		
+2QYJ	structure	repeat_curated	consensus_design	dev	dict	172351	17741	exact	cif	1309	269	1	9909	572	8	492	1591	6	5055	0	0	0	0	0	0	175,0,0,0,1017,117		
+2QYJ	structure	repeat_curated	consensus_design	dev	s1	172351	18681	exact	cif	1309	269	1	9909	572	8	492	1591	6	5995	0	0	0	0	0	0	786,523,0,0,0,0		
+2QYJ	structure	repeat_curated	consensus_design	dev	s2	172351	18198	exact	cif	1309	269	1	9909	572	8	492	1591	126	5392	0	0	0	0	6	95	164,0,0,683,345,117		
+2QYJ	structure	repeat_curated	consensus_design	dev	s3	172351	17550	exact	cif	1309	269	1	9909	572	8	492	1591	17	4853	0	0	0	0	4	136	95,0,906,0,189,119		
+2LZM	structure	control	control_dev	dev	gzip9	191798	49008	n/a																				
+2LZM	structure	control	control_dev	dev	bzip2	191798	40568	n/a																				
+2LZM	structure	control	control_dev	dev	xz9e	191798	31780	n/a																				
+2LZM	structure	control	control_dev	dev	zstd19	191798	39730	n/a																				
+2LZM	structure	control	control_dev	dev	brotli	191798	33204	n/a																				
+2LZM	structure	control	control_dev	dev	delta	191798	21467	exact	cif	1427	282	1	11169	597	8	531	2192	6	6856	0	0	0	0	0	0	1427,0,0,0,0,0		
+2LZM	structure	control	control_dev	dev	dict	191798	20571	exact	cif	1427	282	1	11169	597	8	531	2192	6	5960	0	0	0	0	0	0	171,0,0,0,1138,118		
+2LZM	structure	control	control_dev	dev	s1	191798	21463	exact	cif	1427	282	1	11169	597	8	531	2192	6	6852	0	0	0	0	0	0	1427,0,0,0,0,0		
+2LZM	structure	control	control_dev	dev	s2	191798	20639	exact	cif	1427	282	1	11169	597	8	531	2192	68	5966	0	0	0	0	3	20	171,0,0,120,1018,118		
+2LZM	structure	control	control_dev	dev	s3	191798	20542	exact	cif	1427	282	1	11169	597	8	531	2192	23	5914	0	0	0	0	6	97	154,0,544,0,611,118		
+1MJ0	structure	repeat_curated	consensus_design	dev	gzip9	194431	48623	n/a																				
+1MJ0	structure	repeat_curated	consensus_design	dev	bzip2	194431	40843	n/a																				
+1MJ0	structure	repeat_curated	consensus_design	dev	xz9e	194431	31496	n/a																				
+1MJ0	structure	repeat_curated	consensus_design	dev	zstd19	194431	38691	n/a																				
+1MJ0	structure	repeat_curated	consensus_design	dev	brotli	194431	32757	n/a																				
+1MJ0	structure	repeat_curated	consensus_design	dev	delta	194431	21605	exact	cif	1390	337	1	11534	672	8	597	1888	6	6792	0	0	0	0	0	0	1390,0,0,0,0,0		
+1MJ0	structure	repeat_curated	consensus_design	dev	dict	194431	20554	exact	cif	1390	337	1	11534	672	8	597	1888	6	5741	0	0	0	0	0	0	199,0,0,0,1011,180		
+1MJ0	structure	repeat_curated	consensus_design	dev	s1	194431	21332	exact	cif	1390	337	1	11534	672	8	597	1888	6	6519	0	0	0	0	0	0	925,465,0,0,0,0		
+1MJ0	structure	repeat_curated	consensus_design	dev	s2	194431	20787	exact	cif	1390	337	1	11534	672	8	597	1888	48	5932	0	0	0	0	2	74	177,0,0,497,536,180		
+1MJ0	structure	repeat_curated	consensus_design	dev	s3	194431	20369	exact	cif	1390	337	1	11534	672	8	597	1888	17	5545	0	0	0	0	4	130	143,0,836,0,231,180		
+1MBN	structure	control	control_dev	dev	gzip9	191665	38346	n/a																				
+1MBN	structure	control	control_dev	dev	bzip2	191665	31312	n/a																				
+1MBN	structure	control	control_dev	dev	xz9e	191665	24356	n/a																				
+1MBN	structure	control	control_dev	dev	zstd19	191665	28829	n/a																				
+1MBN	structure	control	control_dev	dev	brotli	191665	25452	n/a																				
+1MBN	structure	control	control_dev	dev	delta	191665	18105	exact	cif	1260	155	1	12415	503	8	526	5	6	4535	0	0	0	0	0	0	1260,0,0,0,0,0		
+1MBN	structure	control	control_dev	dev	dict	191665	18644	exact	cif	1260	155	1	12415	503	8	526	5	6	5074	0	0	0	0	0	0	206,0,0,0,1052,2		
+1MBN	structure	control	control_dev	dev	s1	191665	18105	exact	cif	1260	155	1	12415	503	8	526	5	6	4535	0	0	0	0	0	0	1260,0,0,0,0,0		
+1MBN	structure	control	control_dev	dev	s2	191665	18644	exact	cif	1260	155	1	12415	503	8	526	5	6	5074	0	0	0	0	0	0	206,0,0,0,1052,2		
+1MBN	structure	control	control_dev	dev	s3	191665	18632	exact	cif	1260	155	1	12415	503	8	526	5	33	5035	0	0	0	0	10	107	136,0,598,0,526,0		
+4DB6	structure	repeat_curated	consensus_design	dev	gzip9	209026	53536	n/a																				
+4DB6	structure	repeat_curated	consensus_design	dev	bzip2	209026	44159	n/a																				
+4DB6	structure	repeat_curated	consensus_design	dev	xz9e	209026	34436	n/a																				
+4DB6	structure	repeat_curated	consensus_design	dev	zstd19	209026	41048	n/a																				
+4DB6	structure	repeat_curated	consensus_design	dev	brotli	209026	35341	n/a																				
+4DB6	structure	repeat_curated	consensus_design	dev	delta	209026	21939	exact	cif	1707	350	1	9798	704	8	656	2448	6	8211	0	0	0	0	0	0	1707,0,0,0,0,0		
+4DB6	structure	repeat_curated	consensus_design	dev	dict	209026	20247	exact	cif	1707	350	1	9798	704	8	656	2448	6	6519	0	0	0	0	0	0	195,0,0,0,1359,153		
+4DB6	structure	repeat_curated	consensus_design	dev	s1	209026	21679	exact	cif	1707	350	1	9798	704	8	656	2448	6	7951	0	0	0	0	0	0	952,755,0,0,0,0		
+4DB6	structure	repeat_curated	consensus_design	dev	s2	209026	20926	exact	cif	1707	350	1	9798	704	8	656	2448	190	7014	0	0	0	0	9	154	168,0,0,1090,296,153		
+4DB6	structure	repeat_curated	consensus_design	dev	s3	209026	20177	exact	cif	1707	350	1	9798	704	8	656	2448	10	6445	0	0	0	0	1	194	106,0,1083,0,365,153		
+1NA0	structure	repeat_curated	consensus_design	dev	gzip9	279029	66382	n/a																				
+1NA0	structure	repeat_curated	consensus_design	dev	bzip2	279029	54194	n/a																				
+1NA0	structure	repeat_curated	consensus_design	dev	xz9e	279029	42812	n/a																				
+1NA0	structure	repeat_curated	consensus_design	dev	zstd19	279029	51084	n/a																				
+1NA0	structure	repeat_curated	consensus_design	dev	brotli	279029	43857	n/a																				
+1NA0	structure	repeat_curated	consensus_design	dev	delta	279029	26507	exact	cif	2166	407	2	12159	671	8	449	2790	6	10317	0	0	0	0	0	0	2166,0,0,0,0,0		
+1NA0	structure	repeat_curated	consensus_design	dev	dict	279029	24361	exact	cif	2166	407	2	12159	671	8	449	2790	6	8171	0	0	0	0	0	0	144,0,0,0,1863,159		
+1NA0	structure	repeat_curated	consensus_design	dev	s1	279029	26453	exact	cif	2166	407	2	12159	671	8	449	2790	6	10263	0	0	0	0	0	0	1605,561,0,0,0,0		
+1NA0	structure	repeat_curated	consensus_design	dev	s2	279029	24958	exact	cif	2166	407	2	12159	671	8	449	2790	109	8665	0	0	0	0	5	207	114,0,0,1670,225,157		
+1NA0	structure	repeat_curated	consensus_design	dev	s3	279029	24078	exact	cif	2166	407	2	12159	671	8	449	2790	12	7882	0	0	0	0	2	229	91,0,1634,0,284,157		
+1LYZ	structure	control	control_dev	dev	gzip9	245475	55627	n/a																				
+1LYZ	structure	control	control_dev	dev	bzip2	245475	45366	n/a																				
+1LYZ	structure	control	control_dev	dev	xz9e	245475	37468	n/a																				
+1LYZ	structure	control	control_dev	dev	zstd19	245475	43316	n/a																				
+1LYZ	structure	control	control_dev	dev	brotli	245475	38642	n/a																				
+1LYZ	structure	control	control_dev	dev	delta	245475	26902	exact	cif	1102	230	1	20601	526	8	495	256	6	4902	0	0	0	0	0	0	1102,0,0,0,0,0		
+1LYZ	structure	control	control_dev	dev	dict	245475	27007	exact	cif	1102	230	1	20601	526	8	495	256	6	5007	0	0	0	0	0	0	171,0,0,0,830,101		
+1LYZ	structure	control	control_dev	dev	s1	245475	26893	exact	cif	1102	230	1	20601	526	8	495	256	6	4893	0	0	0	0	0	0	1102,0,0,0,0,0		
+1LYZ	structure	control	control_dev	dev	s2	245475	27007	exact	cif	1102	230	1	20601	526	8	495	256	6	5007	0	0	0	0	0	0	171,0,0,0,830,101		
+1LYZ	structure	control	control_dev	dev	s3	245475	27007	exact	cif	1102	230	1	20601	526	8	495	256	6	5007	0	0	0	0	0	0	171,0,0,0,830,101		
+3EMH	structure	repeat_curated	wd40_propeller	dev	gzip9	316478	80903	n/a																				
+3EMH	structure	repeat_curated	wd40_propeller	dev	bzip2	316478	65492	n/a																				
+3EMH	structure	repeat_curated	wd40_propeller	dev	xz9e	316478	49316	n/a																				
+3EMH	structure	repeat_curated	wd40_propeller	dev	zstd19	316478	61150	n/a																				
+3EMH	structure	repeat_curated	wd40_propeller	dev	brotli	316478	52857	n/a																				
+3EMH	structure	repeat_curated	wd40_propeller	dev	delta	316478	30949	exact	cif	2676	575	1	12995	978	8	749	3259	6	12846	0	0	0	0	0	0	2676,0,0,0,0,0		
+3EMH	structure	repeat_curated	wd40_propeller	dev	dict	316478	28109	exact	cif	2676	575	1	12995	978	8	749	3259	6	10006	0	0	0	0	0	0	197,0,0,0,2210,269		
+3EMH	structure	repeat_curated	wd40_propeller	dev	s1	316478	30913	exact	cif	2676	575	1	12995	978	8	749	3259	6	12810	0	0	0	0	0	0	2390,286,0,0,0,0		
+3EMH	structure	repeat_curated	wd40_propeller	dev	s2	316478	28402	exact	cif	2676	575	1	12995	978	8	749	3259	152	10153	0	0	0	0	7	52	190,0,0,352,1865,269		
+3EMH	structure	repeat_curated	wd40_propeller	dev	s3	316478	27894	exact	cif	2676	575	1	12995	978	8	749	3259	22	9775	0	0	0	0	5	215	179,0,1401,0,827,269		
+1SVX	structure	repeat_curated	consensus_design	dev	gzip9	459320	118648	n/a																				
+1SVX	structure	repeat_curated	consensus_design	dev	bzip2	459320	96750	n/a																				
+1SVX	structure	repeat_curated	consensus_design	dev	xz9e	459320	73072	n/a																				
+1SVX	structure	repeat_curated	consensus_design	dev	zstd19	459320	94050	n/a																				
+1SVX	structure	repeat_curated	consensus_design	dev	brotli	459320	76748	n/a																				
+1SVX	structure	repeat_curated	consensus_design	dev	delta	459320	41130	exact	cif	4245	741	2	13837	918	8	861	5420	6	19971	0	0	0	0	0	0	4245,0,0,0,0,0		
+1SVX	structure	repeat_curated	consensus_design	dev	dict	459320	36011	exact	cif	4245	741	2	13837	918	8	861	5420	6	14853	0	0	0	0	0	0	168,0,0,0,3860,217		
+1SVX	structure	repeat_curated	consensus_design	dev	s1	459320	40943	exact	cif	4245	741	2	13837	918	8	861	5420	6	19784	0	0	0	0	0	0	3836,409,0,0,0,0		
+1SVX	structure	repeat_curated	consensus_design	dev	s2	459320	36580	exact	cif	4245	741	2	13837	918	8	861	5420	194	15234	0	0	0	0	9	98	130,0,0,638,3262,215		
+1SVX	structure	repeat_curated	consensus_design	dev	s3	459320	35838	exact	cif	4245	741	2	13837	918	8	861	5420	78	14608	0	0	0	0	24	322	94,0,1921,0,2013,217		
+1P22	structure	repeat_curated	wd40_propeller	dev	gzip9	475352	122632	n/a																				
+1P22	structure	repeat_curated	wd40_propeller	dev	bzip2	475352	100765	n/a																				
+1P22	structure	repeat_curated	wd40_propeller	dev	xz9e	475352	76808	n/a																				
+1P22	structure	repeat_curated	wd40_propeller	dev	zstd19	475352	97383	n/a																				
+1P22	structure	repeat_curated	wd40_propeller	dev	brotli	475352	80813	n/a																				
+1P22	structure	repeat_curated	wd40_propeller	dev	delta	475352	43234	exact	cif	4340	544	3	16036	947	8	939	5121	6	20068	0	0	0	0	0	0	4340,0,0,0,0,0		
+1P22	structure	repeat_curated	wd40_propeller	dev	dict	475352	39368	exact	cif	4340	544	3	16036	947	8	939	5121	6	16203	0	0	0	0	0	0	185,0,0,0,4147,8		
+1P22	structure	repeat_curated	wd40_propeller	dev	s1	475352	43236	exact	cif	4340	544	3	16036	947	8	939	5121	6	20070	0	0	0	0	0	0	4338,2,0,0,0,0		
+1P22	structure	repeat_curated	wd40_propeller	dev	s2	475352	39368	exact	cif	4340	544	3	16036	947	8	939	5121	6	16203	0	0	0	0	0	0	185,0,0,0,4147,8		
+1P22	structure	repeat_curated	wd40_propeller	dev	s3	475352	39306	exact	cif	4340	544	3	16036	947	8	939	5121	84	16063	0	0	0	0	28	246	160,0,1553,0,2619,8		
+5OQV	structure	repeat_curated	amyloid_fibril	dev	gzip9	550588	127243	n/a																				
+5OQV	structure	repeat_curated	amyloid_fibril	dev	bzip2	550588	92619	n/a																				
+5OQV	structure	repeat_curated	amyloid_fibril	dev	xz9e	550588	64648	n/a																				
+5OQV	structure	repeat_curated	amyloid_fibril	dev	zstd19	550588	93712	n/a																				
+5OQV	structure	repeat_curated	amyloid_fibril	dev	brotli	550588	76177	n/a																				
+5OQV	structure	repeat_curated	amyloid_fibril	dev	delta	550588	36908	exact	cif	5805	378	9	9503	315	8	659	673	6	25637	0	0	0	0	0	0	5805,0,0,0,0,0		
+5OQV	structure	repeat_curated	amyloid_fibril	dev	dict	550588	22562	exact	cif	5805	378	9	9503	315	8	659	673	6	11292	0	0	0	0	0	0	470,0,0,0,5317,18		
+5OQV	structure	repeat_curated	amyloid_fibril	dev	s1	550588	35977	exact	cif	5805	378	9	9503	315	8	659	673	6	24706	0	0	0	0	0	0	5171,634,0,0,0,0		
+5OQV	structure	repeat_curated	amyloid_fibril	dev	s2	550588	19569	exact	cif	5805	378	9	9503	315	8	659	673	134	8171	0	0	0	0	8	336	286,0,0,5160,357,2		
+5OQV	structure	repeat_curated	amyloid_fibril	dev	s3	550588	20088	exact	cif	5805	378	9	9503	315	8	659	673	25	8799	0	0	0	0	9	344	253,0,5214,0,318,20		
+6CU7	structure	repeat_curated	amyloid_fibril	dev	gzip9	492794	111866	n/a																				
+6CU7	structure	repeat_curated	amyloid_fibril	dev	bzip2	492794	88236	n/a																				
+6CU7	structure	repeat_curated	amyloid_fibril	dev	xz9e	492794	57592	n/a																				
+6CU7	structure	repeat_curated	amyloid_fibril	dev	zstd19	492794	80826	n/a																				
+6CU7	structure	repeat_curated	amyloid_fibril	dev	brotli	492794	66776	n/a																				
+6CU7	structure	repeat_curated	amyloid_fibril	dev	delta	492794	35705	exact	cif	4140	600	10	16200	242	17	347	808	6	17978	0	0	0	0	0	0	4140,0,0,0,0,0		
+6CU7	structure	repeat_curated	amyloid_fibril	dev	dict	492794	26273	exact	cif	4140	600	10	16200	242	17	347	808	6	8547	0	0	0	0	0	0	122,0,0,0,4000,18		
+6CU7	structure	repeat_curated	amyloid_fibril	dev	s1	492794	34281	exact	cif	4140	600	10	16200	242	17	347	808	6	16554	0	0	0	0	0	0	3397,743,0,0,0,0		
+6CU7	structure	repeat_curated	amyloid_fibril	dev	s2	492794	21749	exact	cif	4140	600	10	16200	242	17	347	808	178	3851	0	0	0	0	10	539	113,0,0,3719,308,0		
+6CU7	structure	repeat_curated	amyloid_fibril	dev	s3	492794	22218	exact	cif	4140	600	10	16200	242	17	347	808	21	4477	0	0	0	0	10	548	122,0,3744,0,256,18		
+2H9M	structure	repeat_curated	wd40_propeller	dev	gzip9	567657	141573	n/a																				
+2H9M	structure	repeat_curated	wd40_propeller	dev	bzip2	567657	115414	n/a																				
+2H9M	structure	repeat_curated	wd40_propeller	dev	xz9e	567657	81548	n/a																				
+2H9M	structure	repeat_curated	wd40_propeller	dev	zstd19	567657	105278	n/a																				
+2H9M	structure	repeat_curated	wd40_propeller	dev	brotli	567657	90277	n/a																				
+2H9M	structure	repeat_curated	wd40_propeller	dev	delta	567657	47804	exact	cif	5270	1090	2	14947	962	8	928	5806	6	25038	0	0	0	0	0	0	5270,0,0,0,0,0		
+2H9M	structure	repeat_curated	wd40_propeller	dev	dict	567657	42137	exact	cif	5270	1090	2	14947	962	8	928	5806	6	19371	0	0	0	0	0	0	206,0,0,0,4591,473		
+2H9M	structure	repeat_curated	wd40_propeller	dev	s1	567657	47760	exact	cif	5270	1090	2	14947	962	8	928	5806	6	24994	0	0	0	0	0	0	5006,264,0,0,0,0		
+2H9M	structure	repeat_curated	wd40_propeller	dev	s2	567657	42938	exact	cif	5270	1090	2	14947	962	8	928	5806	215	19963	0	0	0	0	10	354	201,0,0,2717,1883,469		
+2H9M	structure	repeat_curated	wd40_propeller	dev	s3	567657	40834	exact	cif	5270	1090	2	14947	962	8	928	5806	34	18040	0	0	0	0	8	527	175,0,3797,0,827,471		
+4DBA	structure	repeat_curated	consensus_design	dev	gzip9	625941	156690	n/a																				
+4DBA	structure	repeat_curated	consensus_design	dev	bzip2	625941	123245	n/a																				
+4DBA	structure	repeat_curated	consensus_design	dev	xz9e	625941	95460	n/a																				
+4DBA	structure	repeat_curated	consensus_design	dev	zstd19	625941	113447	n/a																				
+4DBA	structure	repeat_curated	consensus_design	dev	brotli	625941	99934	n/a																				
+4DBA	structure	repeat_curated	consensus_design	dev	delta	625941	49650	exact	cif	5976	859	4	12469	560	8	600	8282	6	27616	0	0	0	0	0	0	5976,0,0,0,0,0		
+4DBA	structure	repeat_curated	consensus_design	dev	dict	625941	42722	exact	cif	5976	859	4	12469	560	8	600	8282	6	20688	0	0	0	0	0	0	175,0,0,0,5723,78		
+4DBA	structure	repeat_curated	consensus_design	dev	s1	625941	49500	exact	cif	5976	859	4	12469	560	8	600	8282	6	27466	0	0	0	0	0	0	5247,729,0,0,0,0		
+4DBA	structure	repeat_curated	consensus_design	dev	s2	625941	44830	exact	cif	5976	859	4	12469	560	8	600	8282	362	22440	0	0	0	0	17	583	174,0,0,4366,1360,76		
+4DBA	structure	repeat_curated	consensus_design	dev	s3	625941	41265	exact	cif	5976	859	4	12469	560	8	600	8282	28	19209	0	0	0	0	6	771	84,0,5596,0,220,76		
+6SHS	structure	repeat_curated	amyloid_fibril	dev	gzip9	670728	153493	n/a																				
+6SHS	structure	repeat_curated	amyloid_fibril	dev	bzip2	670728	110233	n/a																				
+6SHS	structure	repeat_curated	amyloid_fibril	dev	xz9e	670728	82828	n/a																				
+6SHS	structure	repeat_curated	amyloid_fibril	dev	zstd19	670728	110444	n/a																				
+6SHS	structure	repeat_curated	amyloid_fibril	dev	brotli	670728	94873	n/a																				
+6SHS	structure	repeat_curated	amyloid_fibril	dev	delta	670728	41071	exact	cif	7068	480	12	9107	314	8	607	90	6	30833	0	0	0	0	0	0	7068,0,0,0,0,0		
+6SHS	structure	repeat_curated	amyloid_fibril	dev	dict	670728	19516	exact	cif	7068	480	12	9107	314	8	607	90	6	9279	0	0	0	0	0	0	290,0,0,0,6754,24		
+6SHS	structure	repeat_curated	amyloid_fibril	dev	s1	670728	40818	exact	cif	7068	480	12	9107	314	8	607	90	6	30580	0	0	0	0	0	0	7067,1,0,0,0,0		
+6SHS	structure	repeat_curated	amyloid_fibril	dev	s2	670728	15781	exact	cif	7068	480	12	9107	314	8	607	90	142	5408	0	0	0	0	11	440	268,0,0,6479,319,2		
+6SHS	structure	repeat_curated	amyloid_fibril	dev	s3	670728	16657	exact	cif	7068	480	12	9107	314	8	607	90	18	6408	0	0	0	0	12	445	244,0,6496,0,304,24		
+2H14	structure	repeat_curated	wd40_propeller	dev	gzip9	586686	149845	n/a																				
+2H14	structure	repeat_curated	wd40_propeller	dev	bzip2	586686	122235	n/a																				
+2H14	structure	repeat_curated	wd40_propeller	dev	xz9e	586686	93932	n/a																				
+2H14	structure	repeat_curated	wd40_propeller	dev	zstd19	586686	111819	n/a																				
+2H14	structure	repeat_curated	wd40_propeller	dev	brotli	586686	99056	n/a																				
+2H14	structure	repeat_curated	wd40_propeller	dev	delta	586686	66023	exact	cif	2873	834	1	46299	1230	8	721	3477	6	14174	0	0	0	0	0	0	2873,0,0,0,0,0		
+2H14	structure	repeat_curated	wd40_propeller	dev	dict	586686	63750	exact	cif	2873	834	1	46299	1230	8	721	3477	6	11901	0	0	0	0	0	0	172,0,0,0,2170,531		
+2H14	structure	repeat_curated	wd40_propeller	dev	s1	586686	66000	exact	cif	2873	834	1	46299	1230	8	721	3477	6	14151	0	0	0	0	0	0	2602,271,0,0,0,0		
+2H14	structure	repeat_curated	wd40_propeller	dev	s2	586686	64030	exact	cif	2873	834	1	46299	1230	8	721	3477	150	12037	0	0	0	0	7	50	165,0,0,364,1813,531		
+2H14	structure	repeat_curated	wd40_propeller	dev	s3	586686	63519	exact	cif	2873	834	1	46299	1230	8	721	3477	25	11651	0	0	0	0	6	215	146,0,1394,0,802,531		
+1GP2	structure	repeat_curated	wd40_propeller	dev	gzip9	686486	172163	n/a																				
+1GP2	structure	repeat_curated	wd40_propeller	dev	bzip2	686486	134927	n/a																				
+1GP2	structure	repeat_curated	wd40_propeller	dev	xz9e	686486	96460	n/a																				
+1GP2	structure	repeat_curated	wd40_propeller	dev	zstd19	686486	123463	n/a																				
+1GP2	structure	repeat_curated	wd40_propeller	dev	brotli	686486	109422	n/a																				
+1GP2	structure	repeat_curated	wd40_propeller	dev	delta	686486	57454	exact	cif	6197	1128	3	17079	1048	8	1158	8942	6	29104	0	0	0	0	0	0	6197,0,0,0,0,0		
+1GP2	structure	repeat_curated	wd40_propeller	dev	dict	686486	51601	exact	cif	6197	1128	3	17079	1048	8	1158	8942	6	23251	0	0	0	0	0	0	205,0,0,0,5602,390		
+1GP2	structure	repeat_curated	wd40_propeller	dev	s1	686486	57437	exact	cif	6197	1128	3	17079	1048	8	1158	8942	6	29087	0	0	0	0	0	0	6197,0,0,0,0,0		
+1GP2	structure	repeat_curated	wd40_propeller	dev	s2	686486	51771	exact	cif	6197	1128	3	17079	1048	8	1158	8942	92	23335	0	0	0	0	4	30	205,0,0,182,5420,390		
+1GP2	structure	repeat_curated	wd40_propeller	dev	s3	686486	51303	exact	cif	6197	1128	3	17079	1048	8	1158	8942	97	22862	0	0	0	0	32	440	131,0,2551,0,3127,388		
+1GOT	structure	repeat_curated	wd40_propeller	dev	gzip9	732453	179006	n/a																				
+1GOT	structure	repeat_curated	wd40_propeller	dev	bzip2	732453	141832	n/a																				
+1GOT	structure	repeat_curated	wd40_propeller	dev	xz9e	732453	103024	n/a																				
+1GOT	structure	repeat_curated	wd40_propeller	dev	zstd19	732453	132269	n/a																				
+1GOT	structure	repeat_curated	wd40_propeller	dev	brotli	732453	115363	n/a																				
+1GOT	structure	repeat_curated	wd40_propeller	dev	delta	732453	61544	exact	cif	6448	1352	3	19451	1197	8	1204	8823	6	30746	0	0	0	0	0	0	6448,0,0,0,0,0		
+1GOT	structure	repeat_curated	wd40_propeller	dev	dict	732453	55589	exact	cif	6448	1352	3	19451	1197	8	1204	8823	6	24791	0	0	0	0	0	0	215,0,0,0,5617,616		
+1GOT	structure	repeat_curated	wd40_propeller	dev	s1	732453	61508	exact	cif	6448	1352	3	19451	1197	8	1204	8823	6	30710	0	0	0	0	0	0	6448,0,0,0,0,0		
+1GOT	structure	repeat_curated	wd40_propeller	dev	s2	732453	55917	exact	cif	6448	1352	3	19451	1197	8	1204	8823	298	24827	0	0	0	0	14	104	165,0,0,633,5036,614		
+1GOT	structure	repeat_curated	wd40_propeller	dev	s3	732453	55303	exact	cif	6448	1352	3	19451	1197	8	1204	8823	94	24417	0	0	0	0	29	448	124,0,2630,0,3080,614		
+4DB8	structure	repeat_curated	consensus_design	dev	gzip9	761786	185626	n/a																				
+4DB8	structure	repeat_curated	consensus_design	dev	bzip2	761786	143599	n/a																				
+4DB8	structure	repeat_curated	consensus_design	dev	xz9e	761786	109692	n/a																				
+4DB8	structure	repeat_curated	consensus_design	dev	zstd19	761786	131049	n/a																				
+4DB8	structure	repeat_curated	consensus_design	dev	brotli	761786	112619	n/a																				
+4DB8	structure	repeat_curated	consensus_design	dev	delta	761786	55971	exact	cif	7385	1108	4	13196	680	8	777	7050	6	34145	0	0	0	0	0	0	7385,0,0,0,0,0		
+4DB8	structure	repeat_curated	consensus_design	dev	dict	761786	46317	exact	cif	7385	1108	4	13196	680	8	777	7050	6	24491	0	0	0	0	0	0	189,0,0,0,7060,136		
+4DB8	structure	repeat_curated	consensus_design	dev	s1	761786	55789	exact	cif	7385	1108	4	13196	680	8	777	7050	6	33963	0	0	0	0	0	0	6380,1005,0,0,0,0		
+4DB8	structure	repeat_curated	consensus_design	dev	s2	761786	50410	exact	cif	7385	1108	4	13196	680	8	777	7050	568	28022	0	0	0	0	27	796	155,0,0,5845,1253,132		
+4DB8	structure	repeat_curated	consensus_design	dev	s3	761786	45433	exact	cif	7385	1108	4	13196	680	8	777	7050	29	23584	0	0	0	0	6	949	106,0,6637,0,508,134		
+1ERJ	structure	repeat_curated	wd40_propeller	dev	gzip9	853334	216434	n/a																				
+1ERJ	structure	repeat_curated	wd40_propeller	dev	bzip2	853334	168111	n/a																				
+1ERJ	structure	repeat_curated	wd40_propeller	dev	xz9e	853334	128360	n/a																				
+1ERJ	structure	repeat_curated	wd40_propeller	dev	zstd19	853334	157627	n/a																				
+1ERJ	structure	repeat_curated	wd40_propeller	dev	brotli	853334	135919	n/a																				
+1ERJ	structure	repeat_curated	wd40_propeller	dev	delta	853334	69484	exact	cif	8244	1320	3	17492	1096	8	1168	11255	6	38350	0	0	0	0	0	0	8244,0,0,0,0,0		
+1ERJ	structure	repeat_curated	wd40_propeller	dev	dict	853334	59152	exact	cif	8244	1320	3	17492	1096	8	1168	11255	6	28018	0	0	0	0	0	0	342,0,0,0,7637,265		
+1ERJ	structure	repeat_curated	wd40_propeller	dev	s1	853334	69408	exact	cif	8244	1320	3	17492	1096	8	1168	11255	6	38274	0	0	0	0	0	0	8243,1,0,0,0,0		
+1ERJ	structure	repeat_curated	wd40_propeller	dev	s2	853334	57850	exact	cif	8244	1320	3	17492	1096	8	1168	11255	276	26446	0	0	0	0	13	760	244,0,0,5660,2079,261		
+1ERJ	structure	repeat_curated	wd40_propeller	dev	s3	853334	54875	exact	cif	8244	1320	3	17492	1096	8	1168	11255	64	23683	0	0	0	0	18	913	222,0,6577,0,1180,265		
+4DB9	structure	repeat_curated	consensus_design	dev	gzip9	955260	234561	n/a																				
+4DB9	structure	repeat_curated	consensus_design	dev	bzip2	955260	180792	n/a																				
+4DB9	structure	repeat_curated	consensus_design	dev	xz9e	955260	125808	n/a																				
+4DB9	structure	repeat_curated	consensus_design	dev	zstd19	955260	160228	n/a																				
+4DB9	structure	repeat_curated	consensus_design	dev	brotli	955260	146297	n/a																				
+4DB9	structure	repeat_curated	consensus_design	dev	delta	955260	68170	exact	cif	9508	1616	6	13250	608	8	698	9205	6	44286	0	0	0	0	0	0	9508,0,0,0,0,0		
+4DB9	structure	repeat_curated	consensus_design	dev	dict	955260	55181	exact	cif	9508	1616	6	13250	608	8	698	9205	6	31297	0	0	0	0	0	0	231,0,0,0,8879,398		
+4DB9	structure	repeat_curated	consensus_design	dev	s1	955260	67987	exact	cif	9508	1616	6	13250	608	8	698	9205	6	44103	0	0	0	0	0	0	8755,753,0,0,0,0		
+4DB9	structure	repeat_curated	consensus_design	dev	s2	955260	55787	exact	cif	9508	1616	6	13250	608	8	698	9205	310	31599	0	0	0	0	15	1136	139,0,0,8433,548,388		
+4DB9	structure	repeat_curated	consensus_design	dev	s3	955260	50580	exact	cif	9508	1616	6	13250	608	8	698	9205	27	26675	0	0	0	0	7	1210	79,0,8678,0,353,398		
+1NEX	structure	repeat_curated	wd40_propeller	dev	gzip9	981977	247812	n/a																				
+1NEX	structure	repeat_curated	wd40_propeller	dev	bzip2	981977	195587	n/a																				
+1NEX	structure	repeat_curated	wd40_propeller	dev	xz9e	981977	135476	n/a																				
+1NEX	structure	repeat_curated	wd40_propeller	dev	zstd19	981977	177179	n/a																				
+1NEX	structure	repeat_curated	wd40_propeller	dev	brotli	981977	154534	n/a																				
+1NEX	structure	repeat_curated	wd40_propeller	dev	delta	981977	78703	exact	cif	9435	1231	4	21015	1176	8	1200	11659	6	43530	0	0	0	0	0	0	9435,0,0,0,0,0		
+1NEX	structure	repeat_curated	wd40_propeller	dev	dict	981977	67438	exact	cif	9435	1231	4	21015	1176	8	1200	11659	6	32265	0	0	0	0	0	0	199,0,0,0,9158,78		
+1NEX	structure	repeat_curated	wd40_propeller	dev	s1	981977	77555	exact	cif	9435	1231	4	21015	1176	8	1200	11659	6	42382	0	0	0	0	0	0	5464,3971,0,0,0,0		
+1NEX	structure	repeat_curated	wd40_propeller	dev	s2	981977	68499	exact	cif	9435	1231	4	21015	1176	8	1200	11659	261	33071	0	0	0	0	12	576	197,0,0,4618,4544,76		
+1NEX	structure	repeat_curated	wd40_propeller	dev	s3	981977	65443	exact	cif	9435	1231	4	21015	1176	8	1200	11659	100	30176	0	0	0	0	33	930	176,0,6807,0,2376,76		
+5O3T	structure	repeat_curated	amyloid_fibril	dev	gzip9	1066260	238630	n/a																				
+5O3T	structure	repeat_curated	amyloid_fibril	dev	bzip2	1066260	165288	n/a																				
+5O3T	structure	repeat_curated	amyloid_fibril	dev	xz9e	1066260	128168	n/a																				
+5O3T	structure	repeat_curated	amyloid_fibril	dev	zstd19	1066260	167762	n/a																				
+5O3T	structure	repeat_curated	amyloid_fibril	dev	brotli	1066260	143861	n/a																				
+5O3T	structure	repeat_curated	amyloid_fibril	dev	delta	1066260	62753	exact	cif	11360	730	10	10532	435	8	711	6	6	50949	0	0	0	0	0	0	11360,0,0,0,0,0		
+5O3T	structure	repeat_curated	amyloid_fibril	dev	dict	1066260	31656	exact	cif	11360	730	10	10532	435	8	711	6	6	19852	0	0	0	0	0	0	285,0,0,0,11055,20		
+5O3T	structure	repeat_curated	amyloid_fibril	dev	s1	1066260	62634	exact	cif	11360	730	10	10532	435	8	711	6	6	50830	0	0	0	0	0	0	11359,1,0,0,0,0		
+5O3T	structure	repeat_curated	amyloid_fibril	dev	s2	1066260	20958	exact	cif	11360	730	10	10532	435	8	711	6	123	9038	0	0	0	0	9	657	276,0,0,10224,858,2		
+5O3T	structure	repeat_curated	amyloid_fibril	dev	s3	1066260	24067	exact	cif	11360	730	10	10532	435	8	711	6	24	12246	0	0	0	0	11	668	284,0,10303,0,751,22		
+5O3L	structure	repeat_curated	amyloid_fibril	dev	gzip9	1068872	238944	n/a																				
+5O3L	structure	repeat_curated	amyloid_fibril	dev	bzip2	1068872	164391	n/a																				
+5O3L	structure	repeat_curated	amyloid_fibril	dev	xz9e	1068872	126744	n/a																				
+5O3L	structure	repeat_curated	amyloid_fibril	dev	zstd19	1068872	169676	n/a																				
+5O3L	structure	repeat_curated	amyloid_fibril	dev	brotli	1068872	143349	n/a																				
+5O3L	structure	repeat_curated	amyloid_fibril	dev	delta	1068872	63364	exact	cif	11360	730	10	10940	435	8	711	6	6	51152	0	0	0	0	0	0	11360,0,0,0,0,0		
+5O3L	structure	repeat_curated	amyloid_fibril	dev	dict	1068872	33227	exact	cif	11360	730	10	10940	435	8	711	6	6	21015	0	0	0	0	0	0	285,0,0,0,11055,20		
+5O3L	structure	repeat_curated	amyloid_fibril	dev	s1	1068872	63126	exact	cif	11360	730	10	10940	435	8	711	6	6	50914	0	0	0	0	0	0	11359,1,0,0,0,0		
+5O3L	structure	repeat_curated	amyloid_fibril	dev	s2	1068872	21813	exact	cif	11360	730	10	10940	435	8	711	6	143	9465	0	0	0	0	9	657	276,0,0,10224,858,2		
+5O3L	structure	repeat_curated	amyloid_fibril	dev	s3	1068872	25025	exact	cif	11360	730	10	10940	435	8	711	6	25	12795	0	0	0	0	11	665	285,0,10283,0,772,20		
+1TBG	structure	repeat_curated	wd40_propeller	dev	gzip9	1331462	334761	n/a																				
+1TBG	structure	repeat_curated	wd40_propeller	dev	bzip2	1331462	258698	n/a																				
+1TBG	structure	repeat_curated	wd40_propeller	dev	xz9e	1331462	182392	n/a																				
+1TBG	structure	repeat_curated	wd40_propeller	dev	zstd19	1331462	238803	n/a																				
+1TBG	structure	repeat_curated	wd40_propeller	dev	brotli	1331462	208832	n/a																				
+1TBG	structure	repeat_curated	wd40_propeller	dev	delta	1331462	101954	exact	cif	13273	2355	8	19508	1022	8	1184	18096	6	62020	0	0	0	0	0	0	13273,0,0,0,0,0		
+1TBG	structure	repeat_curated	wd40_propeller	dev	dict	1331462	87808	exact	cif	13273	2355	8	19508	1022	8	1184	18096	6	47874	0	0	0	0	0	0	250,0,0,0,12289,734		
+1TBG	structure	repeat_curated	wd40_propeller	dev	s1	1331462	101748	exact	cif	13273	2355	8	19508	1022	8	1184	18096	6	61814	0	0	0	0	0	0	13272,1,0,0,0,0		
+1TBG	structure	repeat_curated	wd40_propeller	dev	s2	1331462	91469	exact	cif	13273	2355	8	19508	1022	8	1184	18096	494	51047	0	0	0	0	23	1077	209,0,0,8287,4045,732		
+1TBG	structure	repeat_curated	wd40_propeller	dev	s3	1331462	84335	exact	cif	13273	2355	8	19508	1022	8	1184	18096	75	44332	0	0	0	0	21	1431	176,0,10655,0,1710,732		
+2BEG	structure	repeat_curated	amyloid_fibril	dev	gzip9	1691827	373135	n/a																				
+2BEG	structure	repeat_curated	amyloid_fibril	dev	bzip2	1691827	247535	n/a																				
+2BEG	structure	repeat_curated	amyloid_fibril	dev	xz9e	1691827	183636	n/a																				
+2BEG	structure	repeat_curated	amyloid_fibril	dev	zstd19	1691827	216271	n/a																				
+2BEG	structure	repeat_curated	amyloid_fibril	dev	brotli	1691827	193203	n/a																				
+2BEG	structure	repeat_curated	amyloid_fibril	dev	delta	1691827	95040	exact	cif	18550	1300	50	11001	248	8	496	6	6	83168	0	0	0	0	0	0	18550,0,0,0,0,0		
+2BEG	structure	repeat_curated	amyloid_fibril	dev	dict	1691827	47385	exact	cif	18550	1300	50	11001	248	8	496	6	6	35513	0	0	0	0	0	0	239,0,0,0,18197,114		
+2BEG	structure	repeat_curated	amyloid_fibril	dev	s1	1691827	90592	exact	cif	18550	1300	50	11001	248	8	496	6	6	78720	0	0	0	0	0	0	1861,16689,0,0,0,0		
+2BEG	structure	repeat_curated	amyloid_fibril	dev	s2	1691827	74639	exact	cif	18550	1300	50	11001	248	8	496	6	2102	60671	0	0	0	0	120	795	216,0,0,11412,6854,68		
+2BEG	structure	repeat_curated	amyloid_fibril	dev	s3	1691827	47214	exact	cif	18550	1300	50	11001	248	8	496	6	178	35170	0	0	0	0	80	1246	212,0,17529,0,709,100		
+2N0A	structure	repeat_curated	amyloid_fibril	dev	gzip9	1886845	417957	n/a																				
+2N0A	structure	repeat_curated	amyloid_fibril	dev	bzip2	1886845	302301	n/a																				
+2N0A	structure	repeat_curated	amyloid_fibril	dev	xz9e	1886845	211720	n/a																				
+2N0A	structure	repeat_curated	amyloid_fibril	dev	zstd19	1886845	285484	n/a																				
+2N0A	structure	repeat_curated	amyloid_fibril	dev	brotli	1886845	251018	n/a																				
+2N0A	structure	repeat_curated	amyloid_fibril	dev	delta	1886845	107187	exact	cif	20160	1400	10	12462	448	8	834	6	6	93314	0	0	0	0	0	0	20160,0,0,0,0,0		
+2N0A	structure	repeat_curated	amyloid_fibril	dev	dict	1886845	59675	exact	cif	20160	1400	10	12462	448	8	834	6	6	45802	0	0	0	0	0	0	292,0,0,0,19844,24		
+2N0A	structure	repeat_curated	amyloid_fibril	dev	s1	1886845	90367	exact	cif	20160	1400	10	12462	448	8	834	6	6	76494	0	0	0	0	0	0	11606,8554,0,0,0,0		
+2N0A	structure	repeat_curated	amyloid_fibril	dev	s2	1886845	60017	exact	cif	20160	1400	10	12462	448	8	834	6	180	45970	0	0	0	0	9	616	292,0,0,8679,11165,24		
+2N0A	structure	repeat_curated	amyloid_fibril	dev	s3	1886845	54260	exact	cif	20160	1400	10	12462	448	8	834	6	245	40148	0	0	0	0	117	824	285,0,11732,0,8119,24		
+5AEI	structure	repeat_curated	consensus_design	dev	gzip9	1464538	355479	n/a																				
+5AEI	structure	repeat_curated	consensus_design	dev	bzip2	1464538	279469	n/a																				
+5AEI	structure	repeat_curated	consensus_design	dev	xz9e	1464538	213892	n/a																				
+5AEI	structure	repeat_curated	consensus_design	dev	zstd19	1464538	243824	n/a																				
+5AEI	structure	repeat_curated	consensus_design	dev	brotli	1464538	221594	n/a																				
+5AEI	structure	repeat_curated	consensus_design	dev	delta	1464538	144672	exact	cif	7694	1801	6	96102	1129	8	1117	9846	6	36355	0	0	0	0	0	0	7694,0,0,0,0,0		
+5AEI	structure	repeat_curated	consensus_design	dev	dict	1464538	137639	exact	cif	7694	1801	6	96102	1129	8	1117	9846	6	29322	0	0	0	0	0	0	353,0,0,0,6422,919		
+5AEI	structure	repeat_curated	consensus_design	dev	s1	1464538	144217	exact	cif	7694	1801	6	96102	1129	8	1117	9846	6	35900	0	0	0	0	0	0	6313,1381,0,0,0,0		
+5AEI	structure	repeat_curated	consensus_design	dev	s2	1464538	137926	exact	cif	7694	1801	6	96102	1129	8	1117	9846	440	29175	0	0	0	0	21	810	237,0,0,6052,492,913		
+5AEI	structure	repeat_curated	consensus_design	dev	s3	1464538	135940	exact	cif	7694	1801	6	96102	1129	8	1117	9846	25	27604	0	0	0	0	6	863	197,0,6008,0,572,917		
+1VYH	structure	repeat_curated	wd40_propeller	dev	gzip9	4092219	1008637	n/a																				
+1VYH	structure	repeat_curated	wd40_propeller	dev	bzip2	4092219	739007	n/a																				
+1VYH	structure	repeat_curated	wd40_propeller	dev	xz9e	4092219	505248	n/a																				
+1VYH	structure	repeat_curated	wd40_propeller	dev	zstd19	4092219	683281	n/a																				
+1VYH	structure	repeat_curated	wd40_propeller	dev	brotli	4092219	605830	n/a																				
+1VYH	structure	repeat_curated	wd40_propeller	dev	delta	4092219	267227	exact	cif	41590	5280	20	37608	763	8	1431	37480	6	189820	0	0	0	0	0	0	41590,0,0,0,0,0		
+1VYH	structure	repeat_curated	wd40_propeller	dev	dict	4092219	219884	exact	cif	41590	5280	20	37608	763	8	1431	37480	6	142477	0	0	0	0	0	0	308,0,0,0,41240,42		
+1VYH	structure	repeat_curated	wd40_propeller	dev	s1	4092219	267235	exact	cif	41590	5280	20	37608	763	8	1431	37480	6	189828	0	0	0	0	0	0	38768,2822,0,0,0,0		
+1VYH	structure	repeat_curated	wd40_propeller	dev	s2	4092219	217814	exact	cif	41590	5280	20	37608	763	8	1431	37480	1147	139266	0	0	0	0	52	4232	198,0,0,33310,8076,6		
+1VYH	structure	repeat_curated	wd40_propeller	dev	s3	4092219	203088	exact	cif	41590	5280	20	37608	763	8	1431	37480	106	125581	0	0	0	0	34	5053	170,0,39221,0,2157,42		
+2LMN	structure	repeat_curated	amyloid_fibril	dev	gzip9	5058091	1141579	n/a																				
+2LMN	structure	repeat_curated	amyloid_fibril	dev	bzip2	5058091	739552	n/a																				
+2LMN	structure	repeat_curated	amyloid_fibril	dev	xz9e	5058091	527744	n/a																				
+2LMN	structure	repeat_curated	amyloid_fibril	dev	zstd19	5058091	629382	n/a																				
+2LMN	structure	repeat_curated	amyloid_fibril	dev	brotli	5058091	571799	n/a																				
+2LMN	structure	repeat_curated	amyloid_fibril	dev	delta	5058091	276968	exact	cif	57000	3840	120	13423	287	8	741	10	6	262386	0	0	0	0	0	0	57000,0,0,0,0,0		
+2LMN	structure	repeat_curated	amyloid_fibril	dev	dict	5058091	165943	exact	cif	57000	3840	120	13423	287	8	741	10	6	151361	0	0	0	0	0	0	436,0,0,0,56308,256		
+2LMN	structure	repeat_curated	amyloid_fibril	dev	s1	5058091	272636	exact	cif	57000	3840	120	13423	287	8	741	10	6	258054	0	0	0	0	0	0	24904,32096,0,0,0,0		
+2LMN	structure	repeat_curated	amyloid_fibril	dev	s2	5058091	224242	exact	cif	57000	3840	120	13423	287	8	741	10	5860	203806	0	0	0	0	316	2124	430,0,0,33640,22684,246		
+2LMN	structure	repeat_curated	amyloid_fibril	dev	s3	5058091	161226	exact	cif	57000	3840	120	13423	287	8	741	10	736	145914	0	0	0	0	413	3457	415,0,51320,0,5021,244		
+2MXU	structure	repeat_curated	amyloid_fibril	dev	gzip9	5080745	1139911	n/a																				
+2MXU	structure	repeat_curated	amyloid_fibril	dev	bzip2	5080745	771454	n/a																				
+2MXU	structure	repeat_curated	amyloid_fibril	dev	xz9e	5080745	569376	n/a																				
+2MXU	structure	repeat_curated	amyloid_fibril	dev	zstd19	5080745	663358	n/a																				
+2MXU	structure	repeat_curated	amyloid_fibril	dev	brotli	5080745	599356	n/a																				
+2MXU	structure	repeat_curated	amyloid_fibril	dev	delta	5080745	276421	exact	cif	57120	3840	120	13607	279	24	709	10	6	261679	0	0	0	0	0	0	57120,0,0,0,0,0		
+2MXU	structure	repeat_curated	amyloid_fibril	dev	dict	5080745	171239	exact	cif	57120	3840	120	13607	279	24	709	10	6	156497	0	0	0	0	0	0	339,0,0,0,56539,242		
+2MXU	structure	repeat_curated	amyloid_fibril	dev	s1	5080745	237314	exact	cif	57120	3840	120	13607	279	24	709	10	6	222572	0	0	0	0	0	0	5364,51756,0,0,0,0		
+2MXU	structure	repeat_curated	amyloid_fibril	dev	s2	5080745	234478	exact	cif	57120	3840	120	13607	279	24	709	10	4895	214847	0	0	0	0	277	3471	244,0,0,52054,4770,52		
+2MXU	structure	repeat_curated	amyloid_fibril	dev	s3	5080745	164080	exact	cif	57120	3840	120	13607	279	24	709	10	194	149150	0	0	0	0	146	3740	338,0,55303,0,1239,240		
+5KK3	structure	repeat_curated	amyloid_fibril	dev	gzip9	7692573	1719375	n/a																				
+5KK3	structure	repeat_curated	amyloid_fibril	dev	bzip2	7692573	1166133	n/a																				
+5KK3	structure	repeat_curated	amyloid_fibril	dev	xz9e	7692573	797336	n/a																				
+5KK3	structure	repeat_curated	amyloid_fibril	dev	zstd19	7692573	946990	n/a																				
+5KK3	structure	repeat_curated	amyloid_fibril	dev	brotli	7692573	857963	n/a																				
+5KK3	structure	repeat_curated	amyloid_fibril	dev	delta	7692573	414969	exact	cif	85680	5760	180	17916	289	28	814	12	6	395797	0	0	0	0	0	0	85680,0,0,0,0,0		
+5KK3	structure	repeat_curated	amyloid_fibril	dev	dict	7692573	189537	exact	cif	85680	5760	180	17916	289	28	814	12	6	170365	0	0	0	0	0	0	451,0,0,0,84837,392		
+5KK3	structure	repeat_curated	amyloid_fibril	dev	s1	7692573	389341	exact	cif	85680	5760	180	17916	289	28	814	12	6	370169	0	0	0	0	0	0	21388,64292,0,0,0,0		
+5KK3	structure	repeat_curated	amyloid_fibril	dev	s2	7692573	343836	exact	cif	85680	5760	180	17916	289	28	814	12	10043	314627	0	0	0	0	552	4621	425,0,0,68530,16353,372		
+5KK3	structure	repeat_curated	amyloid_fibril	dev	s3	7692573	186937	exact	cif	85680	5760	180	17916	289	28	814	12	628	167143	0	0	0	0	334	5519	407,0,81537,0,3372,364		
+2RNM	structure	repeat_curated	amyloid_fibril	dev	gzip9	10939518	2754503	n/a																				
+2RNM	structure	repeat_curated	amyloid_fibril	dev	bzip2	10939518	1856577	n/a																				
+2RNM	structure	repeat_curated	amyloid_fibril	dev	xz9e	10939518	1474652	n/a																				
+2RNM	structure	repeat_curated	amyloid_fibril	dev	zstd19	10939518	1915525	n/a																				
+2RNM	structure	repeat_curated	amyloid_fibril	dev	brotli	10939518	1529054	n/a																				
+2RNM	structure	repeat_curated	amyloid_fibril	dev	delta	10939518	783333	exact	cif	120280	7900	100	18293	471	8	1060	206047	6	557339	0	0	0	0	0	0	120280,0,0,0,0,0		
+2RNM	structure	repeat_curated	amyloid_fibril	dev	dict	10939518	463796	exact	cif	120280	7900	100	18293	471	8	1060	206047	6	237802	0	0	0	0	0	0	417,0,0,0,119665,198		
+2RNM	structure	repeat_curated	amyloid_fibril	dev	s1	10939518	758243	exact	cif	120280	7900	100	18293	471	8	1060	206047	6	532249	0	0	0	0	0	0	43879,76401,0,0,0,0		
+2RNM	structure	repeat_curated	amyloid_fibril	dev	s2	10939518	609522	exact	cif	120280	7900	100	18293	471	8	1060	206047	8107	375427	0	0	0	0	440	4428	417,0,0,67326,52339,198		
+2RNM	structure	repeat_curated	amyloid_fibril	dev	s3	10939518	459226	exact	cif	120280	7900	100	18293	471	8	1060	206047	1566	231672	0	0	0	0	954	6264	409,0,95902,0,23771,198		
